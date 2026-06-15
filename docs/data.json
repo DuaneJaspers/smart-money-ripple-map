@@ -1736,9 +1736,9 @@
       "trade_type": "buy",
       "trader_count": 4,
       "traders": [
-        "Jefferson Shreve",
-        "Josh Gottheimer",
         "Julia Letlow",
+        "Josh Gottheimer",
+        "Jefferson Shreve",
         "Rob Bresnahan"
       ],
       "trade_count": 4,
@@ -1751,10 +1751,10 @@
       "trade_type": "buy",
       "trader_count": 4,
       "traders": [
-        "Jefferson Shreve",
         "John Boozman",
-        "Katie Britt",
-        "Rob Bresnahan"
+        "Jefferson Shreve",
+        "Rob Bresnahan",
+        "Katie Britt"
       ],
       "trade_count": 4,
       "date_range": "2025-04-30 \u2192 2025-05-13",
@@ -1766,10 +1766,10 @@
       "trade_type": "buy",
       "trader_count": 4,
       "traders": [
-        "Valerie Hoyle",
         "Lisa McClain",
-        "Rob Bresnahan",
-        "Cleo Fields"
+        "Valerie Hoyle",
+        "Cleo Fields",
+        "Rob Bresnahan"
       ],
       "trade_count": 4,
       "date_range": "2025-05-29 \u2192 2025-06-09",
@@ -1781,10 +1781,10 @@
       "trade_type": "buy",
       "trader_count": 4,
       "traders": [
-        "Angus S King, Jr.",
         "Lisa McClain",
-        "Shelley M Capito",
-        "Cleo Fields"
+        "Angus S King, Jr.",
+        "Cleo Fields",
+        "Shelley M Capito"
       ],
       "trade_count": 4,
       "date_range": "2025-07-16 \u2192 2025-07-29",
@@ -1796,10 +1796,10 @@
       "trade_type": "buy",
       "trader_count": 4,
       "traders": [
+        "Lisa McClain",
         "Valerie Hoyle",
-        "John Boozman",
         "Rob Bresnahan",
-        "Lisa McClain"
+        "John Boozman"
       ],
       "trade_count": 4,
       "date_range": "2025-06-06 \u2192 2025-06-11",
@@ -1811,10 +1811,10 @@
       "trade_type": "buy",
       "trader_count": 4,
       "traders": [
-        "Katie Britt",
         "Lisa McClain",
-        "Byron Donalds",
-        "Richard Dean Dr McCormick"
+        "Richard Dean Dr McCormick",
+        "Katie Britt",
+        "Byron Donalds"
       ],
       "trade_count": 4,
       "date_range": "2025-10-24 \u2192 2025-11-07",
@@ -1826,8 +1826,8 @@
       "trade_type": "sell",
       "trader_count": 4,
       "traders": [
-        "Jefferson Shreve",
         "Valerie Hoyle",
+        "Jefferson Shreve",
         "David J. Taylor",
         "Katie Britt"
       ],
@@ -1841,10 +1841,10 @@
       "trade_type": "sell",
       "trader_count": 4,
       "traders": [
-        "Richard Dean Dr McCormick",
-        "Shelley M Capito",
         "Lisa McClain",
-        "Sheldon Whitehouse"
+        "Shelley M Capito",
+        "Sheldon Whitehouse",
+        "Richard Dean Dr McCormick"
       ],
       "trade_count": 4,
       "date_range": "2025-09-04 \u2192 2025-09-18",
@@ -1856,10 +1856,10 @@
       "trade_type": "sell",
       "trader_count": 4,
       "traders": [
-        "Josh Gottheimer",
-        "John McGuire",
         "Julia Letlow",
-        "Thomas H. Kean"
+        "John McGuire",
+        "Thomas H. Kean",
+        "Josh Gottheimer"
       ],
       "trade_count": 4,
       "date_range": "2026-01-23 \u2192 2026-02-02",
@@ -1871,8 +1871,8 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
-        "Angus S King, Jr.",
         "Lisa McClain",
+        "Angus S King, Jr.",
         "Cleo Fields"
       ],
       "trade_count": 3,
@@ -1885,9 +1885,9 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
+        "Lisa McClain",
         "Markwayne Mullin",
-        "Marjorie Taylor Greene",
-        "Lisa McClain"
+        "Marjorie Taylor Greene"
       ],
       "trade_count": 3,
       "date_range": "2025-10-24 \u2192 2025-11-03",
@@ -1899,9 +1899,9 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
-        "David J. Taylor",
         "John Boozman",
-        "Cleo Fields"
+        "Cleo Fields",
+        "David J. Taylor"
       ],
       "trade_count": 3,
       "date_range": "2026-02-26 \u2192 2026-03-12",
@@ -1913,8 +1913,8 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
-        "Gilbert Cisneros",
         "John Fetterman",
+        "Gilbert Cisneros",
         "Richard Dean Dr McCormick"
       ],
       "trade_count": 3,
@@ -1955,9 +1955,9 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
+        "Lloyd Doggett",
         "David J. Taylor",
-        "Richard Dean Dr McCormick",
-        "Lloyd Doggett"
+        "Richard Dean Dr McCormick"
       ],
       "trade_count": 3,
       "date_range": "2026-03-12 \u2192 2026-03-26",
@@ -1970,8 +1970,8 @@
       "trader_count": 3,
       "traders": [
         "Valerie Hoyle",
-        "Rob Bresnahan",
-        "Cleo Fields"
+        "Cleo Fields",
+        "Rob Bresnahan"
       ],
       "trade_count": 3,
       "date_range": "2025-05-23 \u2192 2025-06-06",
@@ -1983,8 +1983,8 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
-        "Josh Gottheimer",
         "Lisa McClain",
+        "Josh Gottheimer",
         "Cleo Fields"
       ],
       "trade_count": 3,
@@ -1997,9 +1997,9 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
-        "Gilbert Cisneros",
         "Lisa McClain",
-        "Cleo Fields"
+        "Cleo Fields",
+        "Gilbert Cisneros"
       ],
       "trade_count": 3,
       "date_range": "2025-10-17 \u2192 2025-10-30",
@@ -2011,9 +2011,9 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
-        "Gilbert Cisneros",
+        "Lisa McClain",
         "John Boozman",
-        "Lisa McClain"
+        "Gilbert Cisneros"
       ],
       "trade_count": 3,
       "date_range": "2025-10-17 \u2192 2025-10-31",
@@ -2025,9 +2025,9 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
+        "Lisa McClain",
         "David J. Taylor",
-        "Katie Britt",
-        "Lisa McClain"
+        "Katie Britt"
       ],
       "trade_count": 3,
       "date_range": "2025-10-30 \u2192 2025-11-07",
@@ -2039,8 +2039,8 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "Nancy Pelosi",
         "Shelley M Capito",
+        "Nancy Pelosi",
         "Thomas H Tuberville"
       ],
       "trade_count": 3,
@@ -2067,9 +2067,9 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
+        "Lisa McClain",
         "Gilbert Cisneros",
-        "Marjorie Taylor Greene",
-        "Lisa McClain"
+        "Marjorie Taylor Greene"
       ],
       "trade_count": 3,
       "date_range": "2025-10-17 \u2192 2025-10-30",
@@ -2081,9 +2081,9 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
+        "Lisa McClain",
         "Dan Newhouse",
-        "Marjorie Taylor Greene",
-        "Lisa McClain"
+        "Marjorie Taylor Greene"
       ],
       "trade_count": 3,
       "date_range": "2025-08-04 \u2192 2025-08-18",
@@ -2095,9 +2095,9 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
-        "Julia Letlow",
+        "Lisa McClain",
         "Valerie Hoyle",
-        "Lisa McClain"
+        "Julia Letlow"
       ],
       "trade_count": 3,
       "date_range": "2025-06-24 \u2192 2025-07-02",
@@ -2110,8 +2110,8 @@
       "trader_count": 3,
       "traders": [
         "Gilbert Cisneros",
-        "Marjorie Taylor Greene",
-        "Richard Dean Dr McCormick"
+        "Richard Dean Dr McCormick",
+        "Marjorie Taylor Greene"
       ],
       "trade_count": 3,
       "date_range": "2025-11-05 \u2192 2025-11-18",
@@ -2123,8 +2123,8 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "Gilbert Cisneros",
         "Daniel Meuser",
+        "Gilbert Cisneros",
         "Tim Moore"
       ],
       "trade_count": 3,
@@ -2137,8 +2137,8 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
-        "Valerie Hoyle",
         "Lisa McClain",
+        "Valerie Hoyle",
         "Cleo Fields"
       ],
       "trade_count": 3,
@@ -2151,8 +2151,8 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
-        "Valerie Hoyle",
         "Lisa McClain",
+        "Valerie Hoyle",
         "Cleo Fields"
       ],
       "trade_count": 3,
@@ -2165,9 +2165,9 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
+        "Jonathan Jackson",
         "Gilbert Cisneros",
-        "David J. Taylor",
-        "Jonathan Jackson"
+        "David J. Taylor"
       ],
       "trade_count": 3,
       "date_range": "2026-01-29 \u2192 2026-02-05",
@@ -2180,8 +2180,8 @@
       "trader_count": 3,
       "traders": [
         "Julia Letlow",
-        "David J. Taylor",
-        "Jared Moskowitz"
+        "Jared Moskowitz",
+        "David J. Taylor"
       ],
       "trade_count": 3,
       "date_range": "2025-05-14 \u2192 2025-05-27",
@@ -2193,8 +2193,8 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "John Boozman",
         "Shelley M Capito",
+        "John Boozman",
         "Lisa McClain"
       ],
       "trade_count": 3,
@@ -2207,8 +2207,8 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "Gilbert Cisneros",
         "Lisa McClain",
+        "Gilbert Cisneros",
         "Julie Johnson"
       ],
       "trade_count": 3,
@@ -2221,8 +2221,8 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "Valerie Hoyle",
         "Kevin Hern",
+        "Valerie Hoyle",
         "Thomas H Tuberville"
       ],
       "trade_count": 3,
@@ -2235,8 +2235,8 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "Gilbert Cisneros",
         "Shelley M Capito",
+        "Gilbert Cisneros",
         "Julie Johnson"
       ],
       "trade_count": 3,
@@ -2250,8 +2250,8 @@
       "trader_count": 3,
       "traders": [
         "Josh Gottheimer",
-        "Richard W. Allen",
-        "Markwayne Mullin"
+        "Markwayne Mullin",
+        "Richard W. Allen"
       ],
       "trade_count": 3,
       "date_range": "2026-02-18 \u2192 2026-02-25",
@@ -2263,8 +2263,8 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "Gilbert Cisneros",
         "John Boozman",
+        "Gilbert Cisneros",
         "Julie Johnson"
       ],
       "trade_count": 3,
@@ -2277,8 +2277,8 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "Josh Gottheimer",
         "Valerie Hoyle",
+        "Josh Gottheimer",
         "Lisa McClain"
       ],
       "trade_count": 3,
@@ -2320,8 +2320,8 @@
       "trader_count": 3,
       "traders": [
         "Gilbert Cisneros",
-        "Julie Johnson",
-        "Scott Scott Franklin"
+        "Scott Scott Franklin",
+        "Julie Johnson"
       ],
       "trade_count": 3,
       "date_range": "2025-08-04 \u2192 2025-08-14",
@@ -2334,8 +2334,8 @@
       "trader_count": 3,
       "traders": [
         "Shelley M Capito",
-        "Thomas H Tuberville",
-        "Dan Newhouse"
+        "Dan Newhouse",
+        "Thomas H Tuberville"
       ],
       "trade_count": 3,
       "date_range": "2025-12-11 \u2192 2025-12-17",
@@ -2347,9 +2347,9 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "Julie Johnson",
         "Lisa McClain",
-        "Rafael E Cruz"
+        "Rafael E Cruz",
+        "Julie Johnson"
       ],
       "trade_count": 3,
       "date_range": "2025-10-31 \u2192 2025-11-13",
@@ -2361,9 +2361,9 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
+        "Markwayne Mullin",
         "Steve Cohen",
-        "Julie Johnson",
-        "Markwayne Mullin"
+        "Julie Johnson"
       ],
       "trade_count": 3,
       "date_range": "2025-12-17 \u2192 2025-12-18",
@@ -2375,8 +2375,8 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "John Boozman",
         "Valerie Hoyle",
+        "John Boozman",
         "Thomas H. Kean"
       ],
       "trade_count": 3,
@@ -2389,8 +2389,8 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "John W. Rose",
         "Lisa McClain",
+        "John W. Rose",
         "Scott Scott Franklin"
       ],
       "trade_count": 3,
@@ -2403,8 +2403,8 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "Katie Britt",
         "Lisa McClain",
+        "Katie Britt",
         "Julie Johnson"
       ],
       "trade_count": 3,
@@ -2417,9 +2417,9 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
+        "Josh Gottheimer",
         "Jefferson Shreve",
-        "David J. Taylor",
-        "Josh Gottheimer"
+        "David J. Taylor"
       ],
       "trade_count": 3,
       "date_range": "2025-05-08 \u2192 2025-05-22",
@@ -2445,9 +2445,9 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
+        "Lisa McClain",
         "Valerie Hoyle",
-        "Ritchie John Torres",
-        "Lisa McClain"
+        "Ritchie John Torres"
       ],
       "trade_count": 3,
       "date_range": "2025-07-02 \u2192 2025-07-11",
@@ -2473,8 +2473,8 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "Markwayne Mullin",
         "Julia Letlow",
+        "Markwayne Mullin",
         "Cleo Fields"
       ],
       "trade_count": 3,
@@ -2488,8 +2488,8 @@
       "trader_count": 3,
       "traders": [
         "Julia Letlow",
-        "Byron Donalds",
-        "Julie Johnson"
+        "Julie Johnson",
+        "Byron Donalds"
       ],
       "trade_count": 3,
       "date_range": "2025-12-04 \u2192 2025-12-18",
@@ -2501,9 +2501,9 @@
       "trade_type": "buy",
       "trader_count": 3,
       "traders": [
-        "Lloyd Doggett",
         "Lisa McClain",
-        "Jonathan Jackson"
+        "Jonathan Jackson",
+        "Lloyd Doggett"
       ],
       "trade_count": 3,
       "date_range": "2025-06-03 \u2192 2025-06-17",
@@ -2515,8 +2515,8 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "John Boozman",
         "Shelley M Capito",
+        "John Boozman",
         "Julie Johnson"
       ],
       "trade_count": 3,
@@ -2530,8 +2530,8 @@
       "trader_count": 3,
       "traders": [
         "Lisa McClain",
-        "Adam Smith",
-        "Julie Johnson"
+        "Julie Johnson",
+        "Adam Smith"
       ],
       "trade_count": 3,
       "date_range": "2025-08-04 \u2192 2025-08-14",
@@ -2557,9 +2557,9 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "Gilbert Cisneros",
+        "Jonathan Jackson",
         "Mark Alford",
-        "Jonathan Jackson"
+        "Gilbert Cisneros"
       ],
       "trade_count": 3,
       "date_range": "2026-03-09 \u2192 2026-03-16",
@@ -2585,9 +2585,9 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "Gilbert Cisneros",
         "Shelley M Capito",
-        "Rob Bresnahan"
+        "Rob Bresnahan",
+        "Gilbert Cisneros"
       ],
       "trade_count": 3,
       "date_range": "2025-12-11 \u2192 2025-12-11",
@@ -2599,8 +2599,8 @@
       "trade_type": "sell",
       "trader_count": 3,
       "traders": [
-        "Markwayne Mullin",
         "Lisa McClain",
+        "Markwayne Mullin",
         "Jonathan Jackson"
       ],
       "trade_count": 3,
@@ -2614,14 +2614,1309 @@
       "trader_count": 3,
       "traders": [
         "Josh Gottheimer",
-        "Julie Johnson",
-        "Jonathan Jackson"
+        "Jonathan Jackson",
+        "Julie Johnson"
       ],
       "trade_count": 3,
       "date_range": "2025-08-12 \u2192 2025-08-14",
       "amount_est": "$3,003 \u2013 $45,000"
     }
   ],
+  "nl": {
+    "stats": {
+      "afm_transactions": 9033,
+      "afm_companies": 134,
+      "mp_sidejobs": 1915,
+      "paid_sidejobs": 302,
+      "mps_with_sidejobs": 448,
+      "date_range": [
+        "2005-12-31",
+        "2026-06-25"
+      ]
+    },
+    "top_companies": [
+      {
+        "company": "Coca-Cola Europacific Partners plc",
+        "transactions": 748,
+        "insiders": 27,
+        "latest": "2026-06-03",
+        "earliest": "2021-01-19"
+      },
+      {
+        "company": "Unilever Plc",
+        "transactions": 726,
+        "insiders": 44,
+        "latest": "2026-05-29",
+        "earliest": "2021-01-11"
+      },
+      {
+        "company": "Tetragon Financial Group Limited",
+        "transactions": 575,
+        "insiders": 30,
+        "latest": "2026-05-28",
+        "earliest": "2007-04-26"
+      },
+      {
+        "company": "Stellantis N.V.",
+        "transactions": 547,
+        "insiders": 51,
+        "latest": "2026-06-04",
+        "earliest": "2014-10-29"
+      },
+      {
+        "company": "STMicroelectronics N.V.",
+        "transactions": 406,
+        "insiders": 15,
+        "latest": "2026-05-29",
+        "earliest": "2018-06-20"
+      },
+      {
+        "company": "Shell Plc",
+        "transactions": 380,
+        "insiders": 31,
+        "latest": "2026-05-22",
+        "earliest": "2021-02-12"
+      },
+      {
+        "company": "Universal Music Group N.V.",
+        "transactions": 271,
+        "insiders": 33,
+        "latest": "2026-05-13",
+        "earliest": "2021-09-21"
+      },
+      {
+        "company": "argenx SE",
+        "transactions": 257,
+        "insiders": 15,
+        "latest": "2026-06-05",
+        "earliest": "2017-06-01"
+      },
+      {
+        "company": "Aegon Ltd.",
+        "transactions": 248,
+        "insiders": 30,
+        "latest": "2026-05-25",
+        "earliest": "2012-05-15"
+      },
+      {
+        "company": "BE Semiconductor Industries N.V.",
+        "transactions": 240,
+        "insiders": 12,
+        "latest": "2026-05-28",
+        "earliest": "2009-03-27"
+      },
+      {
+        "company": "NEPI Rockcastle N.V.",
+        "transactions": 183,
+        "insiders": 30,
+        "latest": "2026-03-11",
+        "earliest": "2017-10-12"
+      },
+      {
+        "company": "Fastned B.V.",
+        "transactions": 180,
+        "insiders": 6,
+        "latest": "2026-05-29",
+        "earliest": "2016-12-30"
+      },
+      {
+        "company": "Icecat N.V.",
+        "transactions": 179,
+        "insiders": 3,
+        "latest": "2026-06-05",
+        "earliest": "2019-03-08"
+      },
+      {
+        "company": "Airbus SE",
+        "transactions": 176,
+        "insiders": 25,
+        "latest": "2026-05-06",
+        "earliest": "2012-06-21"
+      },
+      {
+        "company": "Pershing Square Holdings, Ltd",
+        "transactions": 164,
+        "insiders": 35,
+        "latest": "2024-11-13",
+        "earliest": "2018-05-29"
+      },
+      {
+        "company": "Iveco Group N.V.",
+        "transactions": 151,
+        "insiders": 17,
+        "latest": "2026-05-29",
+        "earliest": "2022-01-01"
+      },
+      {
+        "company": "JDE Peet's N.V.",
+        "transactions": 145,
+        "insiders": 18,
+        "latest": "2026-04-02",
+        "earliest": "2021-03-09"
+      },
+      {
+        "company": "Technip Energies N.V.",
+        "transactions": 141,
+        "insiders": 18,
+        "latest": "2026-05-26",
+        "earliest": "2021-02-16"
+      },
+      {
+        "company": "Ferrari N.V.",
+        "transactions": 139,
+        "insiders": 17,
+        "latest": "2026-04-16",
+        "earliest": "2019-03-19"
+      },
+      {
+        "company": "Robeco Afrika Fonds N.V.",
+        "transactions": 137,
+        "insiders": 6,
+        "latest": "2024-12-31",
+        "earliest": "2011-05-13"
+      },
+      {
+        "company": "Volta Finance Limited",
+        "transactions": 132,
+        "insiders": 7,
+        "latest": "2026-05-01",
+        "earliest": "2015-02-06"
+      },
+      {
+        "company": "DSM-Firmenich AG",
+        "transactions": 123,
+        "insiders": 28,
+        "latest": "2026-05-08",
+        "earliest": "2023-04-18"
+      },
+      {
+        "company": "Ferrovial SE",
+        "transactions": 123,
+        "insiders": 18,
+        "latest": "2026-05-12",
+        "earliest": "2023-07-26"
+      },
+      {
+        "company": "Sligro Food Group N.V.",
+        "transactions": 119,
+        "insiders": 14,
+        "latest": "2026-05-15",
+        "earliest": "2007-03-23"
+      },
+      {
+        "company": "Fugro N.V.",
+        "transactions": 112,
+        "insiders": 11,
+        "latest": "2026-05-22",
+        "earliest": "2013-12-31"
+      }
+    ],
+    "clusters": [
+      {
+        "company": "The Magnum Ice Cream Company N.V.",
+        "insider_count": 20,
+        "transaction_count": 52,
+        "date_range": "2025-12-08 \u2192 2025-12-30",
+        "insiders": [
+          "Bomhard S.",
+          "Graafland R.H.",
+          "ter Kulve D.",
+          "Loh W.",
+          "Gunning T."
+        ]
+      },
+      {
+        "company": "Coca-Cola Europacific Partners plc",
+        "insider_count": 14,
+        "transaction_count": 40,
+        "date_range": "2023-02-21 \u2192 2023-03-20",
+        "insiders": [
+          "Rufart V.",
+          "Galvin J.",
+          "Brickley P.",
+          "Echeverr\u00eda J.A.",
+          "Vuillod V."
+        ]
+      },
+      {
+        "company": "Unilever Plc",
+        "insider_count": 14,
+        "transaction_count": 17,
+        "date_range": "2023-02-15 \u2192 2023-03-13",
+        "insiders": [
+          "Garcia F.",
+          "Paranjpe N.",
+          "Mehta S.",
+          "Close M.",
+          "Kulve, ter P."
+        ]
+      },
+      {
+        "company": "Global InterConnection Group Limited",
+        "insider_count": 14,
+        "transaction_count": 18,
+        "date_range": "2023-07-06 \u2192 2023-07-10",
+        "insiders": [
+          "Disruptive Capital GP Limited",
+          "Disruptive Capital Investments II Limited",
+          "Truell Intergenerational Family Limited Partnership Incorporated",
+          "PSF Capital Reserve LP",
+          "Long Term Assets Limited"
+        ]
+      },
+      {
+        "company": "Sligro Food Group N.V.",
+        "insider_count": 11,
+        "transaction_count": 11,
+        "date_range": "2023-03-24 \u2192 2023-03-24",
+        "insiders": [
+          "Berg, van den G.",
+          "Willigenburg, van J.",
+          "Luijten B.",
+          "B\u00f6gels A.E.",
+          "Bree, de A."
+        ]
+      },
+      {
+        "company": "Ferrari N.V.",
+        "insider_count": 11,
+        "transaction_count": 12,
+        "date_range": "2023-03-03 \u2192 2023-03-15",
+        "insiders": [
+          "Antoniazzi M.",
+          "Galliera E.",
+          "Liuni M. C.",
+          "Pesci A.",
+          "Fulgenzi G."
+        ]
+      },
+      {
+        "company": "NEPI Rockcastle N.V.",
+        "insider_count": 11,
+        "transaction_count": 12,
+        "date_range": "2023-03-13 \u2192 2023-03-31",
+        "insiders": [
+          "Dyer Investments (Pty) Ltd",
+          "Mallet GmbH",
+          "Veer, Van der D.",
+          "Veer, Van der L.",
+          "Veer, Van der J."
+        ]
+      },
+      {
+        "company": "Stellantis N.V.",
+        "insider_count": 10,
+        "transaction_count": 46,
+        "date_range": "2023-05-08 \u2192 2023-06-05",
+        "insiders": [
+          "Palmer, Keith R.K.",
+          "Smiley C.",
+          "Filosa A.",
+          "Semenova E.",
+          "Ch\u00e9reau X."
+        ]
+      },
+      {
+        "company": "Tetragon Financial Group Limited",
+        "insider_count": 10,
+        "transaction_count": 11,
+        "date_range": "2023-03-31 \u2192 2023-04-26",
+        "insiders": [
+          "REG Holdco II Subsidiary I Ltd.",
+          "Griffith, Eugene R.E.",
+          "O'Leary D.C.",
+          "Prince S.",
+          "Haley D. J."
+        ]
+      },
+      {
+        "company": "Aegon Ltd.",
+        "insider_count": 10,
+        "transaction_count": 10,
+        "date_range": "2023-05-25 \u2192 2023-05-25",
+        "insiders": [
+          "J\u00e4kel A.",
+          "Fuller W.",
+          "Keim M.B.A.",
+          "H\u00f6vell-Patrizi, van A.C.C.",
+          "Russell D."
+        ]
+      },
+      {
+        "company": "Ferrovial SE",
+        "insider_count": 10,
+        "transaction_count": 11,
+        "date_range": "2023-07-26 \u2192 2023-08-03",
+        "insiders": [
+          "Pulido Mendoza M.T.",
+          "L\u00f3pez Mozo",
+          "Gaston Najarro J.I.",
+          "Ferreiro Prado A.",
+          "Cerezo Paredes C."
+        ]
+      },
+      {
+        "company": "Technip Energies N.V.",
+        "insider_count": 9,
+        "transaction_count": 16,
+        "date_range": "2023-03-09 \u2192 2023-03-23",
+        "insiders": [
+          "Karoum S.",
+          "B\u00e9lorgeot C.",
+          "Vibert B.",
+          "McGuinty M.",
+          "Poincheval A."
+        ]
+      },
+      {
+        "company": "DSM-Firmenich AG",
+        "insider_count": 9,
+        "transaction_count": 10,
+        "date_range": "2023-04-18 \u2192 2023-05-08",
+        "insiders": [
+          "Leysen T.",
+          "Firmenich A.",
+          "Eykerman P.M.G.",
+          "Firmenich P.",
+          "Matchett G.E."
+        ]
+      },
+      {
+        "company": "Pershing Square Holdings, Ltd",
+        "insider_count": 9,
+        "transaction_count": 9,
+        "date_range": "2023-04-11 \u2192 2023-05-10",
+        "insiders": [
+          "WAFHGR LLC",
+          "Ackman Family GRAT Trust",
+          "2020 GSTON Trust",
+          "WAFHAB LLC",
+          "WAFHON LLC"
+        ]
+      },
+      {
+        "company": "Iveco Group N.V.",
+        "insider_count": 8,
+        "transaction_count": 26,
+        "date_range": "2023-04-30 \u2192 2023-05-15",
+        "insiders": [
+          "Hilse T,",
+          "Sra L.",
+          "Rodr\u00edguez Lagunilla A.",
+          "Olivati S.",
+          "Blaise S."
+        ]
+      },
+      {
+        "company": "Shell Plc",
+        "insider_count": 8,
+        "transaction_count": 16,
+        "date_range": "2023-02-22 \u2192 2023-03-03",
+        "insiders": [
+          "Daniels E.",
+          "Gorman S.",
+          "Ching D.",
+          "Cassidy R.",
+          "Brekelmans H."
+        ]
+      },
+      {
+        "company": "Pryme N.V.",
+        "insider_count": 8,
+        "transaction_count": 8,
+        "date_range": "2023-07-03 \u2192 2023-07-03",
+        "insiders": [
+          "Spiekerman P.",
+          "Christiaansen L.",
+          "Tanaku B.V.",
+          "Lupescu F.",
+          "Schiereck S."
+        ]
+      },
+      {
+        "company": "MotorK Plc",
+        "insider_count": 8,
+        "transaction_count": 8,
+        "date_range": "2023-06-09 \u2192 2023-06-25",
+        "insiders": [
+          "Jacquet E.",
+          "Pinyan",
+          "Marlia",
+          "Rosentuler A.",
+          "Sanchez J."
+        ]
+      },
+      {
+        "company": "Fugro N.V.",
+        "insider_count": 7,
+        "transaction_count": 18,
+        "date_range": "2023-02-23 \u2192 2023-03-13",
+        "insiders": [
+          "Herijgers W.",
+          "Gerson C.",
+          "Bijvank E.",
+          "Vos A.",
+          "Hoogeveen E."
+        ]
+      },
+      {
+        "company": "Universal Music Group N.V.",
+        "insider_count": 7,
+        "transaction_count": 14,
+        "date_range": "2023-03-08 \u2192 2023-03-31",
+        "insiders": [
+          "Harleston J.",
+          "Gerson J.",
+          "Hutcherson E.",
+          "Flageul P.",
+          "Muir B."
+        ]
+      },
+      {
+        "company": "Allfunds Group plc",
+        "insider_count": 7,
+        "transaction_count": 8,
+        "date_range": "2023-04-14 \u2192 2023-04-24",
+        "insiders": [
+          "Renzini G.",
+          "Calvi\u00f1o Perez J.",
+          "O\u00f1oro Carrascal M.",
+          "Largo B.",
+          "Perera A."
+        ]
+      },
+      {
+        "company": "Euronext N.V.",
+        "insider_count": 6,
+        "transaction_count": 7,
+        "date_range": "2023-05-19 \u2192 2023-05-23",
+        "insiders": [
+          "Beudin C.",
+          "Andriessen S.",
+          "Gallagher S.",
+          "Modica G.",
+          "Attia A.D."
+        ]
+      },
+      {
+        "company": "ForFarmers N.V.",
+        "insider_count": 5,
+        "transaction_count": 5,
+        "date_range": "2023-06-05 \u2192 2023-06-28",
+        "insiders": [
+          "Niehof-Duivelshof I.",
+          "Weinberg F.",
+          "Brinkman K.",
+          "Read S.",
+          "Friedlaender E."
+        ]
+      },
+      {
+        "company": "Pharming Group N.V.",
+        "insider_count": 5,
+        "transaction_count": 5,
+        "date_range": "2023-03-21 \u2192 2023-03-21",
+        "insiders": [
+          "Outersterp, van R.",
+          "Toor S.",
+          "Wakkerman J.",
+          "Relan A.",
+          "Sanders M."
+        ]
+      },
+      {
+        "company": "STMicroelectronics N.V.",
+        "insider_count": 5,
+        "transaction_count": 6,
+        "date_range": "2023-04-06 \u2192 2023-04-28",
+        "insiders": [
+          "Monti M.",
+          "Roux J.G.C.",
+          "El-Ouazzane R.",
+          "D'Souza R.",
+          "Rose S.K."
+        ]
+      },
+      {
+        "company": "HAL Trust",
+        "insider_count": 5,
+        "transaction_count": 5,
+        "date_range": "2023-06-16 \u2192 2023-06-16",
+        "insiders": [
+          "Hof, van 't A.",
+          "De Zwarte Bergen N.V.",
+          "Wiechen, van J.N.",
+          "Bridges International Investments Ltd.",
+          "Blanca Flor N.V."
+        ]
+      },
+      {
+        "company": "PostNL N.V.",
+        "insider_count": 5,
+        "transaction_count": 5,
+        "date_range": "2023-05-12 \u2192 2023-05-12",
+        "insiders": [
+          "Reumerman M.H.",
+          "Veldstra J.J.",
+          "Wees, van I.E.",
+          "Eijnden, van den S.L.M.",
+          "Delmulle B.D."
+        ]
+      },
+      {
+        "company": "VEON Ltd.",
+        "insider_count": 5,
+        "transaction_count": 5,
+        "date_range": "2023-04-11 \u2192 2023-04-14",
+        "insiders": [
+          "Brakenhoff J.H.J.",
+          "Terzioglu",
+          "Okandan S.",
+          "Galvani M.P.M.",
+          "Schulz M."
+        ]
+      },
+      {
+        "company": "argenx SE",
+        "insider_count": 4,
+        "transaction_count": 6,
+        "date_range": "2023-03-08 \u2192 2023-04-01",
+        "insiders": [
+          "Moorthy M.",
+          "Ulrichts P.",
+          "Wilk A.",
+          "Vissers N.K.M.J.G."
+        ]
+      },
+      {
+        "company": "BE Semiconductor Industries N.V.",
+        "insider_count": 4,
+        "transaction_count": 4,
+        "date_range": "2023-02-22 \u2192 2023-03-09",
+        "insiders": [
+          "Kok K.M.",
+          "Ho S.P.",
+          "Park J. K.",
+          "Jonge Poerink H.J."
+        ]
+      },
+      {
+        "company": "Airbus SE",
+        "insider_count": 4,
+        "transaction_count": 5,
+        "date_range": "2023-03-02 \u2192 2023-03-17",
+        "insiders": [
+          "Mhun P.",
+          "Jestin C.",
+          "Even B.",
+          "Klauke S."
+        ]
+      },
+      {
+        "company": "Volta Finance Limited",
+        "insider_count": 4,
+        "transaction_count": 4,
+        "date_range": "2023-04-28 \u2192 2023-04-28",
+        "insiders": [
+          "Ogoundale Y.",
+          "Harrison G.",
+          "Page, Le S.",
+          "Kershaw D."
+        ]
+      },
+      {
+        "company": "RELX Plc",
+        "insider_count": 4,
+        "transaction_count": 8,
+        "date_range": "2023-02-17 \u2192 2023-02-20",
+        "insiders": [
+          "Luff N.",
+          "Thomson R.",
+          "Udow H.",
+          "Engstrom E."
+        ]
+      },
+      {
+        "company": "Akzo Nobel N.V.",
+        "insider_count": 4,
+        "transaction_count": 4,
+        "date_range": "2024-04-23 \u2192 2024-04-23",
+        "insiders": [
+          "Sohet A.",
+          "Parker S.",
+          "Bourguignon P.",
+          "Campos D."
+        ]
+      },
+      {
+        "company": "Aalberts N.V.",
+        "insider_count": 4,
+        "transaction_count": 4,
+        "date_range": "2026-04-10 \u2192 2026-04-10",
+        "insiders": [
+          "Voermans R.W.P.M.",
+          "Groot, de P.",
+          "J\u00e4ger O.",
+          "Speight J."
+        ]
+      },
+      {
+        "company": "RHI Magnesita N.V.",
+        "insider_count": 4,
+        "transaction_count": 4,
+        "date_range": "2023-03-06 \u2192 2023-03-06",
+        "insiders": [
+          "Kobel T.",
+          "Oremovic S.",
+          "Franco G.",
+          "Jayendran R."
+        ]
+      },
+      {
+        "company": "Avantium N.V.",
+        "insider_count": 4,
+        "transaction_count": 8,
+        "date_range": "2023-05-10 \u2192 2023-05-15",
+        "insiders": [
+          "Olivier S.",
+          "Portocarero",
+          "Gruter G.",
+          "Meijer W."
+        ]
+      },
+      {
+        "company": "Ariston Holding N.V.",
+        "insider_count": 4,
+        "transaction_count": 4,
+        "date_range": "2025-07-01 \u2192 2025-07-01",
+        "insiders": [
+          "Giuliani E.",
+          "Merloni F.",
+          "Merloni E.",
+          "Merloni C."
+        ]
+      },
+      {
+        "company": "Alumexx N.V.",
+        "insider_count": 4,
+        "transaction_count": 6,
+        "date_range": "2023-12-22 \u2192 2024-01-10",
+        "insiders": [
+          "Hakvoort M.",
+          "Weide, van der L.",
+          "Weide, van der J.",
+          "Weide, van der R."
+        ]
+      },
+      {
+        "company": "SWI Capital Holding Limited",
+        "insider_count": 3,
+        "transaction_count": 15,
+        "date_range": "2026-05-05 \u2192 2026-06-04",
+        "insiders": [
+          "Puyfontaine, de A.",
+          "Puyfontaine, de S.",
+          "George M-H."
+        ]
+      },
+      {
+        "company": "ASM International N.V.",
+        "insider_count": 3,
+        "transaction_count": 7,
+        "date_range": "2023-04-19 \u2192 2023-05-15",
+        "insiders": [
+          "Rossman K.",
+          "Otte R.",
+          "Birmingham B."
+        ]
+      },
+      {
+        "company": "Reinet Investments S.C.A.",
+        "insider_count": 3,
+        "transaction_count": 5,
+        "date_range": "2025-05-27 \u2192 2025-06-11",
+        "insiders": [
+          "Van Zyl",
+          "Longden D.",
+          "Reinet Investment Advisors Limited"
+        ]
+      },
+      {
+        "company": "Fastned B.V.",
+        "insider_count": 3,
+        "transaction_count": 22,
+        "date_range": "2023-02-15 \u2192 2023-02-24",
+        "insiders": [
+          "Carraig Aonair Holding B.V.",
+          "Breesaap B.V.",
+          "Wilhelmina-Dok B.V."
+        ]
+      },
+      {
+        "company": "Royal HZPC Group B.V.",
+        "insider_count": 3,
+        "transaction_count": 4,
+        "date_range": "2023-04-30 \u2192 2023-05-19",
+        "insiders": [
+          "Backx",
+          "Vilsteren, van J.",
+          "Hommes M."
+        ]
+      },
+      {
+        "company": "ING Groep N.V.",
+        "insider_count": 3,
+        "transaction_count": 7,
+        "date_range": "2025-05-09 \u2192 2025-05-12",
+        "insiders": [
+          "Tonella D.",
+          "Stiphout, van M.",
+          "Abay P."
+        ]
+      },
+      {
+        "company": "Koninklijke BAM Groep N.V.",
+        "insider_count": 3,
+        "transaction_count": 7,
+        "date_range": "2024-04-18 \u2192 2024-05-08",
+        "insiders": [
+          "Nelis J.",
+          "van Hooijdonk - Verboom S.",
+          "Wilkinson J."
+        ]
+      },
+      {
+        "company": "Flow Traders Ltd.",
+        "insider_count": 3,
+        "transaction_count": 3,
+        "date_range": "2025-03-13 \u2192 2025-03-13",
+        "insiders": [
+          "Smeets-Flier H.",
+          "Lloyd O.D.",
+          "K\u00fchnel M."
+        ]
+      },
+      {
+        "company": "Havas N.V.",
+        "insider_count": 3,
+        "transaction_count": 24,
+        "date_range": "2024-12-16 \u2192 2025-01-15",
+        "insiders": [
+          "Laroze F.",
+          "YB6",
+          "Dobkine M."
+        ]
+      },
+      {
+        "company": "JDE Peet's N.V.",
+        "insider_count": 3,
+        "transaction_count": 20,
+        "date_range": "2023-03-14 \u2192 2023-04-13",
+        "insiders": [
+          "Adams C.",
+          "Meindertsma E.",
+          "JAB Holdings B.V."
+        ]
+      },
+      {
+        "company": "CVC Capital Partners PLC",
+        "insider_count": 3,
+        "transaction_count": 21,
+        "date_range": "2025-10-06 \u2192 2025-10-14",
+        "insiders": [
+          "Lucas R.R.",
+          "Rappard, van L.R.J.",
+          "Watt F.I."
+        ]
+      },
+      {
+        "company": "Azerion Group N.V.",
+        "insider_count": 3,
+        "transaction_count": 3,
+        "date_range": "2023-04-03 \u2192 2023-04-11",
+        "insiders": [
+          "Merks J.",
+          "Davey B.N.",
+          "Moesman S."
+        ]
+      },
+      {
+        "company": "Envipco Holding N.V.",
+        "insider_count": 3,
+        "transaction_count": 3,
+        "date_range": "2025-09-26 \u2192 2025-09-26",
+        "insiders": [
+          "Gregory Garvey Family Investments LLC",
+          "Bouri M.",
+          "Garvey"
+        ]
+      },
+      {
+        "company": "Pepco Group N.V.",
+        "insider_count": 3,
+        "transaction_count": 3,
+        "date_range": "2023-10-24 \u2192 2023-11-10",
+        "insiders": [
+          "Connolly B.",
+          "Galloway N.",
+          "Williams B."
+        ]
+      },
+      {
+        "company": "ASR Nederland N.V.",
+        "insider_count": 3,
+        "transaction_count": 6,
+        "date_range": "2023-09-25 \u2192 2023-10-25",
+        "insiders": [
+          "Dekker R.E.",
+          "Berg, van den W.",
+          "Sappelli J.F."
+        ]
+      },
+      {
+        "company": "Eurocastle Investment Limited",
+        "insider_count": 3,
+        "transaction_count": 3,
+        "date_range": "2023-06-15 \u2192 2023-06-15",
+        "insiders": [
+          "Thornton S.J.",
+          "Whittet C.E.A.",
+          "Beauvoir Sherwill, de J."
+        ]
+      },
+      {
+        "company": "MotorK PLC",
+        "insider_count": 3,
+        "transaction_count": 3,
+        "date_range": "2025-10-24 \u2192 2025-10-26",
+        "insiders": [
+          "Vandame X.",
+          "Quach J.",
+          "Pinyan"
+        ]
+      },
+      {
+        "company": "TME Pharma N.V.",
+        "insider_count": 3,
+        "transaction_count": 3,
+        "date_range": "2023-06-29 \u2192 2023-06-29",
+        "insiders": [
+          "Coles S.",
+          "Izalco Management B.V.",
+          "LifeSci Consultancy B.V."
+        ]
+      },
+      {
+        "company": "NN Group N.V.",
+        "insider_count": 3,
+        "transaction_count": 3,
+        "date_range": "2025-06-25 \u2192 2025-06-30",
+        "insiders": [
+          "Stuijt",
+          "van Riet >",
+          "Nihot D."
+        ]
+      },
+      {
+        "company": "Credit Europe Bank N.V.",
+        "insider_count": 3,
+        "transaction_count": 4,
+        "date_range": "2024-05-20 \u2192 2024-05-24",
+        "insiders": [
+          "Erbil A. F.",
+          "Osmanova S.",
+          "Davutoglu Z."
+        ]
+      },
+      {
+        "company": "Robeco Afrika Fonds N.V.",
+        "insider_count": 3,
+        "transaction_count": 3,
+        "date_range": "2023-06-30 \u2192 2023-06-30",
+        "insiders": [
+          "Vlooswijk Hoyos E.M.",
+          "Vlooswijk Hoyos E.G.",
+          "Vlooswijk Hoyos I.V."
+        ]
+      },
+      {
+        "company": "Agility Real Estate Inc.",
+        "insider_count": 3,
+        "transaction_count": 3,
+        "date_range": "2024-10-14 \u2192 2024-10-14",
+        "insiders": [
+          "Guggenheim S.",
+          "Escobar Y.",
+          "LeSar P."
+        ]
+      },
+      {
+        "company": "Sif Holding N.V.",
+        "insider_count": 3,
+        "transaction_count": 3,
+        "date_range": "2023-07-07 \u2192 2023-07-07",
+        "insiders": [
+          "Kevenaar F.",
+          "Boogaard, van den M.",
+          "Heemskerk J."
+        ]
+      },
+      {
+        "company": "Refuels N.V.",
+        "insider_count": 3,
+        "transaction_count": 3,
+        "date_range": "2023-05-12 \u2192 2023-05-15",
+        "insiders": [
+          "Preston G.L.",
+          "Thornaby Limited",
+          "Scott M.D."
+        ]
+      },
+      {
+        "company": "Thunderbird Resorts Inc.",
+        "insider_count": 3,
+        "transaction_count": 3,
+        "date_range": "2023-05-17 \u2192 2023-05-17",
+        "insiders": [
+          "Guggenheim S.",
+          "Atallah A.",
+          "LeSar P."
+        ]
+      }
+    ],
+    "top_mp_sidejobs": [
+      {
+        "person_name": "Harm Holman",
+        "fractie": "",
+        "total_jobs": 9,
+        "paid_jobs": 8,
+        "unpaid_jobs": 1
+      },
+      {
+        "person_name": "Khadija Arib",
+        "fractie": "",
+        "total_jobs": 19,
+        "paid_jobs": 5,
+        "unpaid_jobs": 14
+      },
+      {
+        "person_name": "Helma Lodders",
+        "fractie": "",
+        "total_jobs": 11,
+        "paid_jobs": 5,
+        "unpaid_jobs": 6
+      },
+      {
+        "person_name": "Klaas Dijkhoff",
+        "fractie": "",
+        "total_jobs": 8,
+        "paid_jobs": 5,
+        "unpaid_jobs": 3
+      },
+      {
+        "person_name": "Jeanet Nijhof-Leeuw",
+        "fractie": "",
+        "total_jobs": 5,
+        "paid_jobs": 5,
+        "unpaid_jobs": 0
+      },
+      {
+        "person_name": "Jan Klink",
+        "fractie": "",
+        "total_jobs": 15,
+        "paid_jobs": 4,
+        "unpaid_jobs": 11
+      },
+      {
+        "person_name": "Roelof Bisschop",
+        "fractie": "",
+        "total_jobs": 14,
+        "paid_jobs": 4,
+        "unpaid_jobs": 10
+      },
+      {
+        "person_name": "Dennis Ram",
+        "fractie": "",
+        "total_jobs": 11,
+        "paid_jobs": 4,
+        "unpaid_jobs": 7
+      },
+      {
+        "person_name": "Elbert Dijkgraaf",
+        "fractie": "",
+        "total_jobs": 9,
+        "paid_jobs": 4,
+        "unpaid_jobs": 5
+      },
+      {
+        "person_name": "Wytske Postma",
+        "fractie": "",
+        "total_jobs": 9,
+        "paid_jobs": 4,
+        "unpaid_jobs": 5
+      },
+      {
+        "person_name": "Mark Strolenberg",
+        "fractie": "",
+        "total_jobs": 6,
+        "paid_jobs": 4,
+        "unpaid_jobs": 2
+      },
+      {
+        "person_name": "Perjan Moors",
+        "fractie": "",
+        "total_jobs": 6,
+        "paid_jobs": 4,
+        "unpaid_jobs": 2
+      },
+      {
+        "person_name": "Tjebbe van Oostenbruggen",
+        "fractie": "",
+        "total_jobs": 6,
+        "paid_jobs": 4,
+        "unpaid_jobs": 2
+      },
+      {
+        "person_name": "Olaf Ephraim",
+        "fractie": "",
+        "total_jobs": 5,
+        "paid_jobs": 4,
+        "unpaid_jobs": 1
+      },
+      {
+        "person_name": "Kees van der Staaij",
+        "fractie": "",
+        "total_jobs": 29,
+        "paid_jobs": 3,
+        "unpaid_jobs": 26
+      },
+      {
+        "person_name": "Gert-Jan Segers",
+        "fractie": "",
+        "total_jobs": 19,
+        "paid_jobs": 3,
+        "unpaid_jobs": 16
+      },
+      {
+        "person_name": "Paul van Meenen",
+        "fractie": "",
+        "total_jobs": 10,
+        "paid_jobs": 3,
+        "unpaid_jobs": 7
+      },
+      {
+        "person_name": "Martijn Bolkestein",
+        "fractie": "",
+        "total_jobs": 9,
+        "paid_jobs": 3,
+        "unpaid_jobs": 5
+      },
+      {
+        "person_name": "Foort van Oosten",
+        "fractie": "",
+        "total_jobs": 8,
+        "paid_jobs": 3,
+        "unpaid_jobs": 5
+      },
+      {
+        "person_name": "Madeleine van Toorenburg",
+        "fractie": "CDA",
+        "total_jobs": 6,
+        "paid_jobs": 3,
+        "unpaid_jobs": 3
+      }
+    ],
+    "recent_insiders": [
+      {
+        "date": "2026-06-25",
+        "company": "Euronext N.V.",
+        "person": "Melato D."
+      },
+      {
+        "date": "2026-06-10",
+        "company": "SWI Capital Holding Limited",
+        "person": "George M-H."
+      },
+      {
+        "date": "2026-06-09",
+        "company": "ForFarmers N.V.",
+        "person": "Niehof-Duivelshof I."
+      },
+      {
+        "date": "2026-06-09",
+        "company": "ForFarmers N.V.",
+        "person": "Brinkman K."
+      },
+      {
+        "date": "2026-06-09",
+        "company": "Davide Campari - Milano N.V.",
+        "person": "Lagfin S. C. A."
+      },
+      {
+        "date": "2026-06-05",
+        "company": "argenx SE",
+        "person": "Borgions F."
+      },
+      {
+        "date": "2026-06-05",
+        "company": "Pharming Group N.V.",
+        "person": "Bernal I."
+      },
+      {
+        "date": "2026-06-05",
+        "company": "Icecat N.V.",
+        "person": "Icecat International B.V."
+      },
+      {
+        "date": "2026-06-04",
+        "company": "argenx SE",
+        "person": "Borgions F."
+      },
+      {
+        "date": "2026-06-04",
+        "company": "The Magnum Ice Cream Company N.V.",
+        "person": "Schellekens R."
+      },
+      {
+        "date": "2026-06-04",
+        "company": "The Magnum Ice Cream Company N.V.",
+        "person": "O'Brien M."
+      },
+      {
+        "date": "2026-06-04",
+        "company": "Stellantis N.V.",
+        "person": "Cherfan S."
+      },
+      {
+        "date": "2026-06-04",
+        "company": "SWI Capital Holding Limited",
+        "person": "George M-H."
+      },
+      {
+        "date": "2026-06-03",
+        "company": "The Magnum Ice Cream Company N.V.",
+        "person": "Schellekens R."
+      },
+      {
+        "date": "2026-06-03",
+        "company": "The Magnum Ice Cream Company N.V.",
+        "person": "O'Brien M."
+      },
+      {
+        "date": "2026-06-03",
+        "company": "SWI Capital Holding Limited",
+        "person": "George M-H."
+      },
+      {
+        "date": "2026-06-03",
+        "company": "Coca-Cola Europacific Partners plc",
+        "person": "Lusk S."
+      },
+      {
+        "date": "2026-06-03",
+        "company": "Coca-Cola Europacific Partners plc",
+        "person": "Gammell D."
+      },
+      {
+        "date": "2026-06-03",
+        "company": "Coca-Cola Europacific Partners plc",
+        "person": "Echeverr\u00eda J.A."
+      },
+      {
+        "date": "2026-06-03",
+        "company": "Coca-Cola Europacific Partners plc",
+        "person": "Callol A."
+      },
+      {
+        "date": "2026-06-03",
+        "company": "ASM International N.V.",
+        "person": "Ma P."
+      },
+      {
+        "date": "2026-06-02",
+        "company": "The Magnum Ice Cream Company N.V.",
+        "person": "Tanridagli T.T."
+      },
+      {
+        "date": "2026-06-02",
+        "company": "The Magnum Ice Cream Company N.V.",
+        "person": "Schellekens R."
+      },
+      {
+        "date": "2026-06-02",
+        "company": "The Magnum Ice Cream Company N.V.",
+        "person": "McKenzie-Gould V."
+      },
+      {
+        "date": "2026-06-02",
+        "company": "SWI Capital Holding Limited",
+        "person": "George M-H."
+      },
+      {
+        "date": "2026-06-01",
+        "company": "argenx SE",
+        "person": "Moorthy H."
+      },
+      {
+        "date": "2026-06-01",
+        "company": "The Magnum Ice Cream Company N.V.",
+        "person": "Seckin M"
+      },
+      {
+        "date": "2026-06-01",
+        "company": "The Magnum Ice Cream Company N.V.",
+        "person": "Loh W."
+      },
+      {
+        "date": "2026-06-01",
+        "company": "The Magnum Ice Cream Company N.V.",
+        "person": "Desai S."
+      },
+      {
+        "date": "2026-06-01",
+        "company": "Stellantis N.V.",
+        "person": "Thiele S."
+      }
+    ],
+    "sidejobs_by_party": [
+      {
+        "fractie": "CDA",
+        "total_jobs": 6,
+        "paid": 3,
+        "mps": 1
+      },
+      {
+        "fractie": "VVD",
+        "total_jobs": 4,
+        "paid": 0,
+        "mps": 1
+      },
+      {
+        "fractie": "SGP",
+        "total_jobs": 4,
+        "paid": 0,
+        "mps": 1
+      },
+      {
+        "fractie": "GroenLinks-PvdA",
+        "total_jobs": 1,
+        "paid": 0,
+        "mps": 1
+      },
+      {
+        "fractie": "D66",
+        "total_jobs": 4,
+        "paid": 0,
+        "mps": 1
+      },
+      {
+        "fractie": "50PLUS",
+        "total_jobs": 1,
+        "paid": 0,
+        "mps": 1
+      }
+    ]
+  },
   "insights": [
     {
       "text": "1153 trades (22%) were filed after the 45-day legal deadline",

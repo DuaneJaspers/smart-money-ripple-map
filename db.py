@@ -52,10 +52,37 @@ def init_db():
         UNIQUE(trade_id)
     );
 
+    CREATE TABLE IF NOT EXISTS nl_insider_transactions (
+        id          INTEGER PRIMARY KEY AUTOINCREMENT,
+        date        TEXT NOT NULL,
+        company     TEXT NOT NULL,
+        person      TEXT,
+        source      TEXT,
+        UNIQUE(date, company, person)
+    );
+
+    CREATE TABLE IF NOT EXISTS nl_mp_sidejobs (
+        id                  INTEGER PRIMARY KEY AUTOINCREMENT,
+        person_name         TEXT NOT NULL,
+        functie             TEXT,
+        fractie             TEXT,
+        description         TEXT,
+        compensation_type   TEXT,
+        compensation_note   TEXT,
+        is_active           INTEGER,
+        period_from         TEXT,
+        period_to           TEXT,
+        source              TEXT,
+        UNIQUE(person_name, description, period_from)
+    );
+
     CREATE INDEX IF NOT EXISTS idx_trades_ticker ON trades(ticker);
     CREATE INDEX IF NOT EXISTS idx_trades_date ON trades(trade_date);
     CREATE INDEX IF NOT EXISTS idx_trades_trader ON trades(trader);
     CREATE INDEX IF NOT EXISTS idx_prices_ticker ON prices(ticker, date);
+    CREATE INDEX IF NOT EXISTS idx_nl_insider_company ON nl_insider_transactions(company);
+    CREATE INDEX IF NOT EXISTS idx_nl_insider_date ON nl_insider_transactions(date);
+    CREATE INDEX IF NOT EXISTS idx_nl_mp_name ON nl_mp_sidejobs(person_name);
     """)
     conn.commit()
     conn.close()

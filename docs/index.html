@@ -171,6 +171,83 @@
             </table>
         </section>
 
+        <!-- ══ NETHERLANDS ════════════════════════════════════ -->
+        <section class="section" id="netherlands">
+            <div class="section-title">
+                <span class="section-num">🇳🇱</span>
+                <h2>Netherlands: Insider Trading + MP Conflicts</h2>
+            </div>
+            <p class="section-sub">AFM insider register (MAR Art. 19) + Tweede Kamer financial disclosures</p>
+            <div class="stat-row" id="nl-stats"></div>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <span class="section-num">NL-1</span>
+                <h2>Dutch Insider Clusters</h2>
+            </div>
+            <p class="section-sub">3+ insiders at the same company trading within 30 days — possible coordinated signal</p>
+            <table class="data-table">
+                <thead><tr>
+                    <th>Company</th><th>Insiders</th><th>Transactions</th><th>Window</th>
+                </tr></thead>
+                <tbody id="nl-clusters-body"></tbody>
+            </table>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <span class="section-num">NL-2</span>
+                <h2>Most Active Insider Companies</h2>
+            </div>
+            <table class="data-table">
+                <thead><tr>
+                    <th>Company</th><th>Insider Transactions</th><th>Unique Insiders</th><th>Latest</th>
+                </tr></thead>
+                <tbody id="nl-companies-body"></tbody>
+            </table>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <span class="section-num">NL-3</span>
+                <h2>MP Side Jobs (Conflict of Interest Register)</h2>
+            </div>
+            <p class="section-sub">Tweede Kamer MPs with paid external positions. Unlike the US, NL has no STOCK Act — but MPs must disclose side jobs.</p>
+            <table class="data-table">
+                <thead><tr>
+                    <th>MP</th><th>Party</th><th>Paid Jobs</th><th>Unpaid</th><th>Total</th>
+                </tr></thead>
+                <tbody id="nl-sidejobs-body"></tbody>
+            </table>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <span class="section-num">NL-4</span>
+                <h2>Side Jobs by Party</h2>
+            </div>
+            <table class="data-table">
+                <thead><tr>
+                    <th>Party</th><th>Paid Jobs</th><th>Total Jobs</th><th>MPs</th>
+                </tr></thead>
+                <tbody id="nl-party-body"></tbody>
+            </table>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <span class="section-num">NL-5</span>
+                <h2>Recent AFM Insider Transactions</h2>
+            </div>
+            <table class="data-table">
+                <thead><tr>
+                    <th>Date</th><th>Company</th><th>Insider</th>
+                </tr></thead>
+                <tbody id="nl-recent-body"></tbody>
+            </table>
+        </section>
+
         <!-- ══ ABOUT ══════════════════════════════════════════ -->
         <section class="section" id="about">
             <div class="section-title">
@@ -178,11 +255,13 @@
                 <h2>About</h2>
             </div>
             <div class="prose">
-                <p><strong>Smart Money Ripple Map</strong> tracks every stock trade disclosed by members of the US Congress under the STOCK Act (Stop Trading on Congressional Knowledge Act of 2012). The law requires representatives and senators to disclose transactions over $1,000 within 45 days.</p>
+                <p><strong>Smart Money Ripple Map</strong> tracks every stock trade disclosed by members of the US Congress under the STOCK Act (Stop Trading on Congressional Knowledge Act of 2012). The law requires representatives and senators to disclose transactions over $1,000 within 45 days. For the Netherlands, we track AFM insider transactions (MAR Art. 19) and Tweede Kamer MP conflict-of-interest disclosures.</p>
                 <h2>Data Sources</h2>
                 <ul>
-                    <li><strong>Congressional trades:</strong> CongressInvests API (aggregating House Clerk PTRs + Senate EFD)</li>
-                    <li><strong>Stock prices:</strong> Yahoo Finance historical data</li>
+                    <li><strong>🇺🇸 Congressional trades:</strong> CongressInvests API (aggregating House Clerk PTRs + Senate EFD)</li>
+                    <li><strong>🇺🇸 Stock prices:</strong> Yahoo Finance historical data</li>
+                    <li><strong>🇳🇱 AFM Insider Register:</strong> Autoriteit Financiële Markten (MAR Art. 19 disclosures)</li>
+                    <li><strong>🇳🇱 MP Side Jobs:</strong> Tweede Kamer OData API (PersoonNevenfunctie)</li>
                     <li><strong>Returns:</strong> Computed from entry price vs 7/30/90-day forward prices</li>
                 </ul>
                 <h2>Methodology</h2>
@@ -230,6 +309,7 @@ fetch('data.json').then(r => r.json()).then(D => {
     renderTickers(D.top_tickers);
     renderLate(D.late_filers);
     renderRecent(D.recent_trades);
+    renderNetherlands(D.nl);
 }).catch(e => {
     document.querySelector('.hero').innerHTML = '<div style="padding:60px;text-align:center;color:#ef4444">Failed to load data.json. Run <code>python analyzer.py</code></div>';
 });
@@ -398,6 +478,74 @@ function renderRecent(trades) {
             <td class="num mono small">${t.amount_min ? '$' + (t.amount_min/1000).toFixed(0) + 'K' : '—'}</td>
             <td class="small">${fmtDate(t.trade_date)}</td>
             <td class="num mono ${lagClass}">${t.disclosure_lag || '—'}${t.disclosure_lag ? 'd' : ''}</td>
+        </tr>`;
+    }).join('');
+}
+
+// ════════════════════════════════════════
+// NETHERLANDS
+// ════════════════════════════════════════
+function renderNetherlands(nl) {
+    if (!nl || !nl.stats || nl.stats.afm_transactions === 0) return;
+
+    const s = nl.stats;
+    document.getElementById('nl-stats').innerHTML = `
+        <div class="stat"><div class="stat-val">${s.afm_transactions.toLocaleString()}</div><div class="stat-label">AFM Insider Transactions</div></div>
+        <div class="stat"><div class="stat-val">${s.afm_companies}</div><div class="stat-label">Companies</div></div>
+        <div class="stat"><div class="stat-val">${s.mp_sidejobs.toLocaleString()}</div><div class="stat-label">MP Side Jobs</div></div>
+        <div class="stat"><div class="stat-val">${s.paid_sidejobs}</div><div class="stat-label">Paid Positions</div></div>
+        <div class="stat"><div class="stat-val">${s.mps_with_sidejobs}</div><div class="stat-label">MPs with Side Jobs</div></div>
+    `;
+
+    // Clusters
+    if (nl.clusters && nl.clusters.length) {
+        document.getElementById('nl-clusters-body').innerHTML = nl.clusters.slice(0, 15).map(c => {
+            return `<tr>
+                <td><strong>${c.company}</strong></td>
+                <td class="num" style="color:${ORANGE}">${c.insider_count}</td>
+                <td class="num">${c.transaction_count}</td>
+                <td class="small muted">${c.date_range}</td>
+            </tr>`;
+        }).join('');
+    }
+
+    // Top companies
+    document.getElementById('nl-companies-body').innerHTML = nl.top_companies.map(c => {
+        return `<tr>
+            <td><strong>${c.company}</strong></td>
+            <td class="num">${c.transactions}</td>
+            <td class="num">${c.insiders}</td>
+            <td class="small muted">${c.latest ? c.latest.slice(0,10) : '—'}</td>
+        </tr>`;
+    }).join('');
+
+    // MP side jobs
+    document.getElementById('nl-sidejobs-body').innerHTML = nl.top_mp_sidejobs.map(m => {
+        return `<tr>
+            <td><strong>${m.person_name}</strong></td>
+            <td class="small muted">${m.fractie || '—'}</td>
+            <td class="num" style="color:${ORANGE}">${m.paid_jobs || 0}</td>
+            <td class="num muted">${m.unpaid_jobs || 0}</td>
+            <td class="num">${m.total_jobs}</td>
+        </tr>`;
+    }).join('');
+
+    // By party
+    document.getElementById('nl-party-body').innerHTML = nl.sidejobs_by_party.map(p => {
+        return `<tr>
+            <td><strong>${p.fractie}</strong></td>
+            <td class="num" style="color:${ORANGE}">${p.paid}</td>
+            <td class="num">${p.total_jobs}</td>
+            <td class="num">${p.mps}</td>
+        </tr>`;
+    }).join('');
+
+    // Recent insider transactions
+    document.getElementById('nl-recent-body').innerHTML = nl.recent_insiders.map(t => {
+        return `<tr>
+            <td class="small">${t.date.slice(0,10)}</td>
+            <td><strong>${t.company}</strong></td>
+            <td class="small muted">${t.person || '—'}</td>
         </tr>`;
     }).join('');
 }

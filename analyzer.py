@@ -271,6 +271,109 @@ def export():
     # ── Clusters (from detect function) ──
     data["clusters"] = detect_clusters()
 
+    # ════════════════════════════════════════════════════
+    # NETHERLANDS DATA
+    # ════════════════════════════════════════════════════
+    conn2 = sqlite3.connect(str(DB_PATH))
+    conn2.row_factory = sqlite3.Row
+    nl = {}
+
+    try:
+        nl["stats"] = {
+            "afm_transactions": conn2.execute("SELECT COUNT(*) FROM nl_insider_transactions").fetchone()[0],
+            "afm_companies": conn2.execute("SELECT COUNT(DISTINCT company) FROM nl_insider_transactions").fetchone()[0],
+            "mp_sidejobs": conn2.execute("SELECT COUNT(*) FROM nl_mp_sidejobs").fetchone()[0],
+            "paid_sidejobs": conn2.execute("SELECT COUNT(*) FROM nl_mp_sidejobs WHERE compensation_type='Bezoldigd'").fetchone()[0],
+            "mps_with_sidejobs": conn2.execute("SELECT COUNT(DISTINCT person_name) FROM nl_mp_sidejobs").fetchone()[0],
+            "date_range": [
+                conn2.execute("SELECT MIN(date) FROM nl_insider_transactions").fetchone()[0],
+                conn2.execute("SELECT MAX(date) FROM nl_insider_transactions").fetchone()[0],
+            ],
+        }
+
+        # Most active insider companies
+        nl["top_companies"] = [dict(r) for r in conn2.execute("""
+            SELECT company,
+                   COUNT(*) as transactions,
+                   COUNT(DISTINCT person) as insiders,
+                   MAX(date) as latest,
+                   MIN(date) as earliest
+            FROM nl_insider_transactions
+            GROUP BY company
+            ORDER BY transactions DESC
+            LIMIT 25
+        """).fetchall()]
+
+        # Insider clusters (multiple insiders at same company within 30 days)
+        nl_insiders = [dict(r) for r in conn2.execute("""
+            SELECT date, company, person FROM nl_insider_transactions
+            ORDER BY date DESC LIMIT 5000
+        """).fetchall()]
+        from collections import defaultdict as dd
+        by_company = dd(list)
+        for t in nl_insiders:
+            by_company[t["company"]].append(t)
+
+        nl["clusters"] = []
+        for company, txs in by_company.items():
+            txs.sort(key=lambda x: x["date"])
+            for i, t in enumerate(txs):
+                window = [t]
+                for j in range(i + 1, len(txs)):
+                    from datetime import datetime as dt2
+                    d1 = dt2.strptime(t["date"][:10], "%Y-%m-%d")
+                    d2 = dt2.strptime(txs[j]["date"][:10], "%Y-%m-%d")
+                    if (d2 - d1).days > 30:
+                        break
+                    window.append(txs[j])
+                unique_insiders = set(w["person"] for w in window)
+                if len(unique_insiders) >= 3:
+                    nl["clusters"].append({
+                        "company": company,
+                        "insider_count": len(unique_insiders),
+                        "transaction_count": len(window),
+                        "date_range": f"{window[0]['date'][:10]} → {window[-1]['date'][:10]}",
+                        "insiders": list(unique_insiders)[:5],
+                    })
+                    break  # one cluster per company
+        nl["clusters"].sort(key=lambda x: x["insider_count"], reverse=True)
+
+        # MP side jobs — top earners / most jobs
+        nl["top_mp_sidejobs"] = [dict(r) for r in conn2.execute("""
+            SELECT person_name, fractie,
+                   COUNT(*) as total_jobs,
+                   SUM(CASE WHEN compensation_type='Bezoldigd' THEN 1 ELSE 0 END) as paid_jobs,
+                   SUM(CASE WHEN compensation_type='Onbezoldigd' THEN 1 ELSE 0 END) as unpaid_jobs
+            FROM nl_mp_sidejobs
+            GROUP BY person_name
+            ORDER BY paid_jobs DESC, total_jobs DESC
+            LIMIT 20
+        """).fetchall()]
+
+        # Recent insider transactions
+        nl["recent_insiders"] = [dict(r) for r in conn2.execute("""
+            SELECT date, company, person FROM nl_insider_transactions
+            ORDER BY date DESC LIMIT 30
+        """).fetchall()]
+
+        # Side jobs by party
+        nl["sidejobs_by_party"] = [dict(r) for r in conn2.execute("""
+            SELECT fractie,
+                   COUNT(*) as total_jobs,
+                   SUM(CASE WHEN compensation_type='Bezoldigd' THEN 1 ELSE 0 END) as paid,
+                   COUNT(DISTINCT person_name) as mps
+            FROM nl_mp_sidejobs
+            WHERE fractie IS NOT NULL AND fractie != ''
+            GROUP BY fractie
+            ORDER BY paid DESC
+        """).fetchall()]
+
+    except sqlite3.OperationalError:
+        nl = {"stats": {"afm_transactions": 0, "mp_sidejobs": 0}}
+    conn2.close()
+
+    data["nl"] = nl
+
     # ── Insights ──
     insights = []
     s = data["stats"]

@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Money Ripple Map — Congressional Trading Intelligence</title>
+    <meta name="description" content="Every stock trade disclosed by US Congress, tracked and scored. We detect trade clusters, compute returns, and flag late filings.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <a href="/">
+                <span class="logo">🌊</span>
+                <span>Smart Money Ripple Map</span>
+            </a>
+        </div>
+        <div class="nav-links">
+            <a href="/">Dashboard</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- ══ HERO ════════════════════════════════════════════ -->
+        <section class="hero">
+            <div class="hero-eyebrow">
+                <span>● LIVE</span>
+                <span>·</span>
+                <span id="hero-counts">— TRADES · — POLITICIANS</span>
+            </div>
+            <h1 class="hero-headline">
+                Every trade Congress makes, <em>tracked and scored.</em>
+            </h1>
+            <p class="hero-tagline">
+                The STOCK Act requires members of Congress to disclose their stock trades within 45 days.
+                We track every disclosure, detect when politicians cluster on the same stock, compute their returns,
+                and flag who's filing late. This is public data — we make it visible.
+            </p>
+            <div class="hero-stats" id="hero-stats"></div>
+        </section>
+
+        <!-- ══ INSIGHTS ════════════════════════════════════════ -->
+        <section class="section">
+            <div class="section-title">
+                <span class="section-num">01</span>
+                <h2>Key Findings</h2>
+            </div>
+            <div class="insight-grid" id="insights"></div>
+        </section>
+
+        <!-- ══ CHARTS ══════════════════════════════════════════ -->
+        <section class="section">
+            <div class="section-title">
+                <span class="section-num">02</span>
+                <h2>Trading Activity</h2>
+            </div>
+            <div class="chart-card">
+                <h3>Buy vs Sell Flow Over Time</h3>
+                <p class="chart-desc">Is Congress net buying or selling? Monthly aggregate of all disclosed transactions.</p>
+                <div style="position: relative; height: 320px;"><canvas id="flowChart"></canvas></div>
+            </div>
+            <div class="two-col">
+                <div class="chart-card">
+                    <h3>Chamber Breakdown</h3>
+                    <p class="chart-desc">House vs Senate trading volume and buy/sell split.</p>
+                    <div style="position: relative; height: 220px;"><canvas id="chamberChart"></canvas></div>
+                </div>
+                <div class="chart-card">
+                    <h3>Disclosure Lag Distribution</h3>
+                    <p class="chart-desc">How quickly do politicians file? The 45-day line is the legal deadline.</p>
+                    <div style="position: relative; height: 220px;"><canvas id="lagChart"></canvas></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ══ CLUSTERS ════════════════════════════════════════ -->
+        <section class="section">
+            <div class="section-title">
+                <span class="section-num">03</span>
+                <h2>Trade Clusters — The Ripple Effect</h2>
+            </div>
+            <p class="section-sub">When 3+ politicians trade the same stock within 2 weeks. Are they following each other, or seeing the same signal?</p>
+            <table class="data-table">
+                <thead><tr>
+                    <th>Stock</th><th>Direction</th><th class="num">Politicians</th>
+                    <th class="num">Trades</th><th>Window</th><th>Est. Volume</th>
+                </tr></thead>
+                <tbody id="cluster-body"></tbody>
+            </table>
+        </section>
+
+        <!-- ══ TOP TRADERS + PERFORMANCE ══════════════════════ -->
+        <div class="two-col">
+            <section class="section">
+                <div class="section-title">
+                    <span class="section-num">04</span>
+                    <h2>Most Active Traders</h2>
+                </div>
+                <table class="data-table compact">
+                    <thead><tr>
+                        <th>Politician</th><th>Chamber</th>
+                        <th class="num">Trades</th><th class="num">Late</th><th>Est. Volume</th>
+                    </tr></thead>
+                    <tbody id="trader-body"></tbody>
+                </table>
+            </section>
+            <section class="section">
+                <div class="section-title">
+                    <span class="section-num">05</span>
+                    <h2>Best Performing Picks</h2>
+                </div>
+                <p class="section-sub">Avg 30-day return after each buy/sell. Positive = they timed it right.</p>
+                <table class="data-table compact">
+                    <thead><tr>
+                        <th>Politician</th><th class="num">Scored</th>
+                        <th class="num">Avg 30d</th><th class="num">Win Rate</th>
+                    </tr></thead>
+                    <tbody id="performer-body"></tbody>
+                </table>
+            </section>
+        </div>
+
+        <!-- ══ TICKERS + LATE FILERS ══════════════════════════ -->
+        <div class="two-col">
+            <section class="section">
+                <div class="section-title">
+                    <span class="section-num">06</span>
+                    <h2>Most Traded Stocks</h2>
+                </div>
+                <table class="data-table compact">
+                    <thead><tr>
+                        <th>Ticker</th><th class="num">Trades</th>
+                        <th class="num">Traders</th><th class="num">Buys</th><th class="num">Sells</th>
+                    </tr></thead>
+                    <tbody id="ticker-body"></tbody>
+                </table>
+            </section>
+            <section class="section">
+                <div class="section-title">
+                    <span class="section-num">07</span>
+                    <h2>Late Filers — Past Deadline</h2>
+                </div>
+                <p class="section-sub">The STOCK Act requires disclosure within 45 days. These politicians missed it.</p>
+                <table class="data-table compact">
+                    <thead><tr>
+                        <th>Politician</th><th class="num">Late</th>
+                        <th class="num">Total</th><th class="num">Avg Lag</th><th class="num">Worst</th>
+                    </tr></thead>
+                    <tbody id="late-body"></tbody>
+                </table>
+            </section>
+        </div>
+
+        <!-- ══ RECENT TRADES ══════════════════════════════════ -->
+        <section class="section">
+            <div class="section-title">
+                <span class="section-num">08</span>
+                <h2>Recent Trades</h2>
+            </div>
+            <table class="data-table compact">
+                <thead><tr>
+                    <th>Politician</th><th>Chamber</th><th>Ticker</th><th>Type</th>
+                    <th class="num">Amount</th><th>Date</th><th class="num">Lag</th>
+                </tr></thead>
+                <tbody id="recent-body"></tbody>
+            </table>
+        </section>
+
+        <!-- ══ ABOUT ══════════════════════════════════════════ -->
+        <section class="section" id="about">
+            <div class="section-title">
+                <span class="section-num">09</span>
+                <h2>About</h2>
+            </div>
+            <div class="prose">
+                <p><strong>Smart Money Ripple Map</strong> tracks every stock trade disclosed by members of the US Congress under the STOCK Act (Stop Trading on Congressional Knowledge Act of 2012). The law requires representatives and senators to disclose transactions over $1,000 within 45 days.</p>
+                <h2>Data Sources</h2>
+                <ul>
+                    <li><strong>Congressional trades:</strong> CongressInvests API (aggregating House Clerk PTRs + Senate EFD)</li>
+                    <li><strong>Stock prices:</strong> Yahoo Finance historical data</li>
+                    <li><strong>Returns:</strong> Computed from entry price vs 7/30/90-day forward prices</li>
+                </ul>
+                <h2>Methodology</h2>
+                <ul>
+                    <li><strong>Clusters:</strong> 3+ unique politicians trading the same ticker in the same direction within a 14-day window</li>
+                    <li><strong>Returns:</strong> For buys, % change from trade date to N days forward. For sells, inverse (selling before a drop = good call)</li>
+                    <li><strong>Late filing:</strong> Any disclosure with >45 days between trade date and filing date</li>
+                </ul>
+                <p>All data is sourced from public government records. This site is for research and educational purposes only — not financial advice.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Data: House Clerk PTRs + Senate EFD via CongressInvests API · Prices: Yahoo Finance · For research purposes only</p>
+    </footer>
+
+<script>
+Chart.defaults.color = '#64748b';
+Chart.defaults.borderColor = '#1e293b';
+Chart.defaults.font.family = "'Inter', sans-serif";
+
+const GREEN = '#10b981', RED = '#ef4444', GOLD = '#f0b429', CYAN = '#22d3ee', PURPLE = '#a663cc', ORANGE = '#fb923c';
+
+function fmtMoney(v) {
+    if (!v || v === 0) return '—';
+    if (v >= 1e6) return '$' + (v/1e6).toFixed(1) + 'M';
+    if (v >= 1e3) return '$' + (v/1e3).toFixed(0) + 'K';
+    return '$' + v.toFixed(0);
+}
+function fmtPct(v) { return v !== null && v !== undefined ? (v >= 0 ? '+' : '') + Number(v).toFixed(1) + '%' : '—'; }
+function fmtDate(d) {
+    if (!d) return '—';
+    const m = ['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    const p = d.split('-'); return p.length===3 ? `${m[+p[1]]} ${p[2]}, ${p[0]}` : d;
+}
+
+fetch('data.json').then(r => r.json()).then(D => {
+    renderHero(D.stats);
+    renderInsights(D.insights);
+    renderCharts(D);
+    renderClusters(D.clusters);
+    renderTraders(D.top_traders);
+    renderPerformers(D.performers);
+    renderTickers(D.top_tickers);
+    renderLate(D.late_filers);
+    renderRecent(D.recent_trades);
+}).catch(e => {
+    document.querySelector('.hero').innerHTML = '<div style="padding:60px;text-align:center;color:#ef4444">Failed to load data.json. Run <code>python analyzer.py</code></div>';
+});
+
+function renderHero(s) {
+    document.getElementById('hero-counts').textContent = `${s.total_trades} TRADES · ${s.unique_traders} POLITICIANS`;
+    const latePct = Math.round(s.late_filings / s.total_trades * 100);
+    document.getElementById('hero-stats').innerHTML = [
+        stat(s.total_trades, 'TRADES TRACKED'),
+        stat(s.unique_traders, 'POLITICIANS'),
+        `<div class="stat-card"><div class="stat-value" style="color:${GREEN}">${s.total_buys}</div><div class="stat-label">BUYS</div></div>`,
+        `<div class="stat-card"><div class="stat-value" style="color:${RED}">${s.total_sells}</div><div class="stat-label">SELLS</div></div>`,
+        `<div class="stat-card"><div class="stat-value" style="color:${latePct > 20 ? RED : GOLD}">${latePct}%</div><div class="stat-label">FILED LATE</div></div>`,
+    ].join('');
+}
+function stat(v, l) { return `<div class="stat-card"><div class="stat-value">${v}</div><div class="stat-label">${l}</div></div>`; }
+
+function renderInsights(insights) {
+    document.getElementById('insights').innerHTML = insights.map(i =>
+        `<div class="insight-card insight-${i.type}"><p>${i.text}</p></div>`
+    ).join('');
+}
+
+function renderCharts(D) {
+    // ── Monthly buy/sell flow ──
+    const months = D.monthly_flow.map(m => m.month);
+    const buys = D.monthly_flow.map(m => m.buys);
+    const sells = D.monthly_flow.map(m => m.sells);
+    new Chart(document.getElementById('flowChart'), {
+        type: 'bar',
+        data: { labels: months, datasets: [
+            { label: 'Buys', data: buys, backgroundColor: GREEN+'88', borderColor: GREEN, borderWidth: 1, borderRadius: 3 },
+            { label: 'Sells', data: sells.map(s => -s), backgroundColor: RED+'88', borderColor: RED, borderWidth: 1, borderRadius: 3 },
+        ]},
+        options: {
+            responsive: true, maintainAspectRatio: false,
+            plugins: { legend: { position: 'top', labels: { usePointStyle: true, padding: 16 }},
+                tooltip: { backgroundColor: '#101623', borderColor: '#334155', borderWidth: 1 }},
+            scales: {
+                x: { stacked: true, grid: { display: false }, ticks: { maxRotation: 45 }},
+                y: { stacked: true, title: { display: true, text: 'Trades (sells shown negative)' }, grid: { color: '#1e293b' }},
+            }
+        }
+    });
+
+    // ── Chamber breakdown ──
+    const chambers = D.chamber_breakdown;
+    new Chart(document.getElementById('chamberChart'), {
+        type: 'bar',
+        data: { labels: chambers.map(c => c.chamber), datasets: [
+            { label: 'Buys', data: chambers.map(c => c.buys), backgroundColor: GREEN+'88', borderColor: GREEN, borderWidth: 1, borderRadius: 4 },
+            { label: 'Sells', data: chambers.map(c => c.sells), backgroundColor: RED+'88', borderColor: RED, borderWidth: 1, borderRadius: 4 },
+        ]},
+        options: {
+            responsive: true, maintainAspectRatio: false,
+            plugins: { legend: { position: 'bottom', labels: { usePointStyle: true, padding: 12 }}},
+            scales: { x: { grid: { display: false }}, y: { beginAtZero: true, grid: { color: '#1e293b' }}}
+        }
+    });
+
+    // ── Disclosure lag ──
+    const lagBuckets = {'0-15': 0, '16-30': 0, '31-45': 0, '46-60': 0, '61-90': 0, '90+': 0};
+    // We'll approximate from stats — compute from recent trades
+    if (D.recent_trades) {
+        D.recent_trades.forEach(t => {
+            const lag = t.disclosure_lag;
+            if (lag === null) return;
+            if (lag <= 15) lagBuckets['0-15']++;
+            else if (lag <= 30) lagBuckets['16-30']++;
+            else if (lag <= 45) lagBuckets['31-45']++;
+            else if (lag <= 60) lagBuckets['46-60']++;
+            else if (lag <= 90) lagBuckets['61-90']++;
+            else lagBuckets['90+']++;
+        });
+    }
+    const lagColors = [GREEN, GREEN+'aa', GOLD, ORANGE, RED+'aa', RED];
+    new Chart(document.getElementById('lagChart'), {
+        type: 'bar',
+        data: { labels: Object.keys(lagBuckets), datasets: [{
+            data: Object.values(lagBuckets),
+            backgroundColor: lagColors.map(c => c + '88'),
+            borderColor: lagColors, borderWidth: 1, borderRadius: 4,
+        }]},
+        options: {
+            responsive: true, maintainAspectRatio: false,
+            plugins: { legend: { display: false }, tooltip: { backgroundColor: '#101623', borderColor: '#334155', borderWidth: 1 }},
+            scales: { x: { grid: { display: false }}, y: { beginAtZero: true, grid: { color: '#1e293b' }}}
+        }
+    });
+}
+
+function renderClusters(clusters) {
+    document.getElementById('cluster-body').innerHTML = clusters.slice(0, 15).map(c => {
+        const dirColor = c.trade_type === 'buy' ? GREEN : RED;
+        const dirIcon = c.trade_type === 'buy' ? '▲' : '▼';
+        return `<tr>
+            <td><strong>${c.ticker}</strong> <span class="muted">${(c.company || '').substring(0, 25)}</span></td>
+            <td><span style="color:${dirColor};font-weight:600">${dirIcon} ${c.trade_type.toUpperCase()}</span></td>
+            <td class="num mono"><strong>${c.trader_count}</strong></td>
+            <td class="num mono">${c.trade_count}</td>
+            <td class="small muted">${c.date_range}</td>
+            <td class="num mono small">${c.amount_est}</td>
+        </tr>`;
+    }).join('');
+}
+
+function renderTraders(traders) {
+    document.getElementById('trader-body').innerHTML = traders.slice(0, 12).map((t, i) =>
+        `<tr>
+            <td><strong>${t.trader}</strong></td>
+            <td class="small muted">${t.chamber}</td>
+            <td class="num mono">${t.total_trades}</td>
+            <td class="num mono ${t.late_filings > 0 ? 'grade-f' : ''}">${t.late_filings || 0}</td>
+            <td class="num mono">${fmtMoney(t.est_volume)}</td>
+        </tr>`
+    ).join('');
+}
+
+function renderPerformers(perf) {
+    document.getElementById('performer-body').innerHTML = perf.slice(0, 12).map(p => {
+        const winRate = p.scored_trades ? Math.round(p.winners_30d / p.scored_trades * 100) : 0;
+        const retColor = p.avg_ret_30d > 0 ? GREEN : RED;
+        return `<tr>
+            <td><strong>${p.trader}</strong></td>
+            <td class="num mono">${p.scored_trades}</td>
+            <td class="num mono" style="color:${retColor};font-weight:600">${fmtPct(p.avg_ret_30d)}</td>
+            <td class="num mono">${winRate}%</td>
+        </tr>`;
+    }).join('');
+}
+
+function renderTickers(tickers) {
+    document.getElementById('ticker-body').innerHTML = tickers.slice(0, 12).map(t =>
+        `<tr>
+            <td><strong>${t.ticker}</strong></td>
+            <td class="num mono">${t.trade_count}</td>
+            <td class="num mono">${t.unique_traders}</td>
+            <td class="num mono" style="color:${GREEN}">${t.buys}</td>
+            <td class="num mono" style="color:${RED}">${t.sells}</td>
+        </tr>`
+    ).join('');
+}
+
+function renderLate(late) {
+    document.getElementById('late-body').innerHTML = late.slice(0, 12).map(l =>
+        `<tr>
+            <td><strong>${l.trader}</strong></td>
+            <td class="num mono grade-f" style="font-weight:600">${l.late_count}</td>
+            <td class="num mono">${l.total_trades}</td>
+            <td class="num mono">${l.avg_lag}d</td>
+            <td class="num mono ${l.worst_lag > 90 ? 'grade-f' : ''}">${l.worst_lag}d</td>
+        </tr>`
+    ).join('');
+}
+
+function renderRecent(trades) {
+    document.getElementById('recent-body').innerHTML = trades.slice(0, 25).map(t => {
+        const typeColor = t.trade_type === 'buy' ? GREEN : RED;
+        const typeIcon = t.trade_type === 'buy' ? '▲' : '▼';
+        const lagClass = t.disclosure_lag > 45 ? 'grade-f' : '';
+        return `<tr>
+            <td><strong>${t.trader}</strong></td>
+            <td class="small muted">${t.chamber}</td>
+            <td class="mono"><strong>${t.ticker}</strong></td>
+            <td style="color:${typeColor};font-weight:600">${typeIcon} ${t.trade_type}</td>
+            <td class="num mono small">${t.amount_min ? '$' + (t.amount_min/1000).toFixed(0) + 'K' : '—'}</td>
+            <td class="small">${fmtDate(t.trade_date)}</td>
+            <td class="num mono ${lagClass}">${t.disclosure_lag || '—'}${t.disclosure_lag ? 'd' : ''}</td>
+        </tr>`;
+    }).join('');
+}
+</script>
+</body>
+</html>

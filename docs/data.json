@@ -1,0 +1,2647 @@
+{
+  "stats": {
+    "total_trades": 5204,
+    "total_buys": 2651,
+    "total_sells": 2553,
+    "unique_tickers": 1094,
+    "unique_traders": 95,
+    "late_filings": 1153,
+    "avg_disclosure_lag": 68.9,
+    "price_points": 9750,
+    "date_range": [
+      "2015-05-08",
+      "2026-12-26"
+    ]
+  },
+  "top_traders": [
+    {
+      "trader": "Nancy Pelosi",
+      "chamber": "House",
+      "total_trades": 8,
+      "buys": 1,
+      "sells": 7,
+      "late_filings": 0,
+      "unique_tickers": 6,
+      "avg_lag": 24.1,
+      "est_volume": 71500000.0
+    },
+    {
+      "trader": "Lisa McClain",
+      "chamber": "House",
+      "total_trades": 1236,
+      "buys": 617,
+      "sells": 619,
+      "late_filings": 455,
+      "unique_tickers": 433,
+      "avg_lag": 47.5,
+      "est_volume": 19430000.0
+    },
+    {
+      "trader": "Gilbert Cisneros",
+      "chamber": "House",
+      "total_trades": 924,
+      "buys": 583,
+      "sells": 341,
+      "late_filings": 7,
+      "unique_tickers": 360,
+      "avg_lag": 26.0,
+      "est_volume": 15595000.0
+    },
+    {
+      "trader": "Cleo Fields",
+      "chamber": "House",
+      "total_trades": 115,
+      "buys": 107,
+      "sells": 8,
+      "late_filings": 0,
+      "unique_tickers": 30,
+      "avg_lag": 16.8,
+      "est_volume": 12615000.0
+    },
+    {
+      "trader": "Jefferson Shreve",
+      "chamber": "House",
+      "total_trades": 130,
+      "buys": 18,
+      "sells": 112,
+      "late_filings": 2,
+      "unique_tickers": 127,
+      "avg_lag": 98.2,
+      "est_volume": 12050000.0
+    },
+    {
+      "trader": "Markwayne Mullin",
+      "chamber": "Senate",
+      "total_trades": 157,
+      "buys": 101,
+      "sells": 56,
+      "late_filings": 52,
+      "unique_tickers": 86,
+      "avg_lag": 223.6,
+      "est_volume": 9700000.0
+    },
+    {
+      "trader": "Valerie Hoyle",
+      "chamber": "House",
+      "total_trades": 347,
+      "buys": 177,
+      "sells": 170,
+      "late_filings": 201,
+      "unique_tickers": 182,
+      "avg_lag": 149.1,
+      "est_volume": 5430000.0
+    },
+    {
+      "trader": "David H McCormick",
+      "chamber": "Senate",
+      "total_trades": 6,
+      "buys": 4,
+      "sells": 2,
+      "late_filings": 0,
+      "unique_tickers": 3,
+      "avg_lag": 20.3,
+      "est_volume": 5365000.0
+    },
+    {
+      "trader": "Tim Moore",
+      "chamber": "House",
+      "total_trades": 62,
+      "buys": 45,
+      "sells": 17,
+      "late_filings": 5,
+      "unique_tickers": 21,
+      "avg_lag": 22.1,
+      "est_volume": 3640000.0
+    },
+    {
+      "trader": "John Boozman",
+      "chamber": "Senate",
+      "total_trades": 206,
+      "buys": 108,
+      "sells": 98,
+      "late_filings": 17,
+      "unique_tickers": 102,
+      "avg_lag": 39.2,
+      "est_volume": 3615000.0
+    },
+    {
+      "trader": "John W Hickenlooper",
+      "chamber": "Senate",
+      "total_trades": 15,
+      "buys": 5,
+      "sells": 10,
+      "late_filings": 3,
+      "unique_tickers": 12,
+      "avg_lag": 93.1,
+      "est_volume": 3330000.0
+    },
+    {
+      "trader": "Julie Johnson",
+      "chamber": "House",
+      "total_trades": 215,
+      "buys": 16,
+      "sells": 199,
+      "late_filings": 0,
+      "unique_tickers": 87,
+      "avg_lag": 26.8,
+      "est_volume": 3225000.0
+    },
+    {
+      "trader": "Julia Letlow",
+      "chamber": "House",
+      "total_trades": 198,
+      "buys": 121,
+      "sells": 77,
+      "late_filings": 161,
+      "unique_tickers": 108,
+      "avg_lag": 249.1,
+      "est_volume": 3005000.0
+    },
+    {
+      "trader": "April McClain Delaney",
+      "chamber": "House",
+      "total_trades": 176,
+      "buys": 92,
+      "sells": 84,
+      "late_filings": 0,
+      "unique_tickers": 35,
+      "avg_lag": 20.3,
+      "est_volume": 2920000.0
+    },
+    {
+      "trader": "Kevin Hern",
+      "chamber": "House",
+      "total_trades": 20,
+      "buys": 0,
+      "sells": 20,
+      "late_filings": 0,
+      "unique_tickers": 18,
+      "avg_lag": 18.9,
+      "est_volume": 2810000.0
+    },
+    {
+      "trader": "David J. Taylor",
+      "chamber": "House",
+      "total_trades": 136,
+      "buys": 78,
+      "sells": 58,
+      "late_filings": 4,
+      "unique_tickers": 29,
+      "avg_lag": 13.1,
+      "est_volume": 2215000.0
+    },
+    {
+      "trader": "Josh Gottheimer",
+      "chamber": "House",
+      "total_trades": 130,
+      "buys": 48,
+      "sells": 82,
+      "late_filings": 0,
+      "unique_tickers": 90,
+      "avg_lag": 30.2,
+      "est_volume": 2160000.0
+    },
+    {
+      "trader": "Tina Smith",
+      "chamber": "Senate",
+      "total_trades": 8,
+      "buys": 0,
+      "sells": 8,
+      "late_filings": 0,
+      "unique_tickers": 5,
+      "avg_lag": 5.0,
+      "est_volume": 1850000.0
+    },
+    {
+      "trader": "Jonathan Jackson",
+      "chamber": "House",
+      "total_trades": 68,
+      "buys": 43,
+      "sells": 25,
+      "late_filings": 25,
+      "unique_tickers": 30,
+      "avg_lag": 74.3,
+      "est_volume": 1845000.0
+    },
+    {
+      "trader": "Sheri Biggs",
+      "chamber": "House",
+      "total_trades": 62,
+      "buys": 1,
+      "sells": 61,
+      "late_filings": 61,
+      "unique_tickers": 62,
+      "avg_lag": 198.3,
+      "est_volume": 1585000.0
+    }
+  ],
+  "top_tickers": [
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft Corporation - Common Stock (MSFT) [ST]",
+      "trade_count": 83,
+      "buys": 48,
+      "sells": 35,
+      "unique_traders": 29,
+      "last_trade": "2026-04-15"
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation - Common Stock",
+      "trade_count": 77,
+      "buys": 54,
+      "sells": 23,
+      "unique_traders": 20,
+      "last_trade": "2026-05-08"
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
+      "trade_count": 58,
+      "buys": 43,
+      "sells": 15,
+      "unique_traders": 16,
+      "last_trade": "2026-04-22"
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple Inc. - Common Stock (AAPL) [ST]",
+      "trade_count": 53,
+      "buys": 27,
+      "sells": 26,
+      "unique_traders": 24,
+      "last_trade": "2026-05-15"
+    },
+    {
+      "ticker": "UNH",
+      "company": "UnitedHealth Group Incorporated Common Stock (UNH) [ST]",
+      "trade_count": 52,
+      "buys": 28,
+      "sells": 24,
+      "unique_traders": 21,
+      "last_trade": "2026-04-22"
+    },
+    {
+      "ticker": "META",
+      "company": "Meta Platforms, Inc. - Class A Common Stock",
+      "trade_count": 42,
+      "buys": 32,
+      "sells": 10,
+      "unique_traders": 14,
+      "last_trade": "2026-02-13"
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom Inc. - Common Stock S 04/27/2026 05/01/2026 $1,001 - $15,000",
+      "trade_count": 41,
+      "buys": 25,
+      "sells": 16,
+      "unique_traders": 14,
+      "last_trade": "2026-04-27"
+    },
+    {
+      "ticker": "HD",
+      "company": "Home Depot, Inc. (HD) [ST] P 05/15/2026 05/28/2026 $1,001 - $15,000",
+      "trade_count": 41,
+      "buys": 23,
+      "sells": 18,
+      "unique_traders": 17,
+      "last_trade": "2026-05-15"
+    },
+    {
+      "ticker": "GOOG",
+      "company": "Alphabet Inc. - Class C Capital Stock",
+      "trade_count": 40,
+      "buys": 27,
+      "sells": 13,
+      "unique_traders": 13,
+      "last_trade": "2026-03-30"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet Inc. - Class A Common Stock (GOOGL) [ST]",
+      "trade_count": 39,
+      "buys": 23,
+      "sells": 16,
+      "unique_traders": 15,
+      "last_trade": "2026-05-15"
+    },
+    {
+      "ticker": "PG",
+      "company": "Procter & Gamble Company (PG) [ST] P 04/27/2026 05/01/2026 $1,001 - $15,000",
+      "trade_count": 34,
+      "buys": 17,
+      "sells": 17,
+      "unique_traders": 18,
+      "last_trade": "2026-04-27"
+    },
+    {
+      "ticker": "JPM",
+      "company": "JP Morgan Chase & Co. Common Stock",
+      "trade_count": 33,
+      "buys": 19,
+      "sells": 14,
+      "unique_traders": 18,
+      "last_trade": "2026-04-13"
+    },
+    {
+      "ticker": "LLY",
+      "company": "Eli Lilly and Company Common Stock (LLY) [ST]",
+      "trade_count": 32,
+      "buys": 16,
+      "sells": 16,
+      "unique_traders": 13,
+      "last_trade": "2026-04-14"
+    },
+    {
+      "ticker": "V",
+      "company": "Visa Inc. (V) [ST]",
+      "trade_count": 32,
+      "buys": 17,
+      "sells": 15,
+      "unique_traders": 13,
+      "last_trade": "2026-04-27"
+    },
+    {
+      "ticker": "TSM",
+      "company": "Taiwan Semiconductor P 04/09/2026 04/09/2026 $1,001 - $15,000",
+      "trade_count": 31,
+      "buys": 21,
+      "sells": 10,
+      "unique_traders": 8,
+      "last_trade": "2026-04-09"
+    },
+    {
+      "ticker": "GS",
+      "company": "Goldman Sachs Group, Inc. (GS) [ST]",
+      "trade_count": 29,
+      "buys": 13,
+      "sells": 16,
+      "unique_traders": 15,
+      "last_trade": "2026-04-16"
+    },
+    {
+      "ticker": "BRK.B",
+      "company": "Berkshire Hathaway Inc. New Common Stock",
+      "trade_count": 27,
+      "buys": 11,
+      "sells": 16,
+      "unique_traders": 13,
+      "last_trade": "2026-03-31"
+    },
+    {
+      "ticker": "JNJ",
+      "company": "Johnson & Johnson Common Stock (JNJ) [ST]",
+      "trade_count": 27,
+      "buys": 11,
+      "sells": 16,
+      "unique_traders": 13,
+      "last_trade": "2026-03-26"
+    },
+    {
+      "ticker": "IBM",
+      "company": "International Business Machines Corporation Common Stock (IBM) [ST]",
+      "trade_count": 25,
+      "buys": 12,
+      "sells": 13,
+      "unique_traders": 9,
+      "last_trade": "2026-04-24"
+    },
+    {
+      "ticker": "BRO",
+      "company": "Brown & Brown, Inc. Common Stock (BRO) [ST]",
+      "trade_count": 24,
+      "buys": 15,
+      "sells": 9,
+      "unique_traders": 7,
+      "last_trade": "2026-04-17"
+    },
+    {
+      "ticker": "ETN",
+      "company": "Eaton Corporation, PLC Ordinary Shares (ETN) [ST]",
+      "trade_count": 24,
+      "buys": 11,
+      "sells": 13,
+      "unique_traders": 11,
+      "last_trade": "2026-04-08"
+    },
+    {
+      "ticker": "PEP",
+      "company": "PepsiCo, Inc. - Common Stock",
+      "trade_count": 24,
+      "buys": 8,
+      "sells": 16,
+      "unique_traders": 14,
+      "last_trade": "2026-03-30"
+    },
+    {
+      "ticker": "UBER",
+      "company": "Uber Technologies, Inc. Common P 04/14/2026 05/07/2026 $1,001 - $15,000",
+      "trade_count": 24,
+      "buys": 14,
+      "sells": 10,
+      "unique_traders": 9,
+      "last_trade": "2026-04-14"
+    },
+    {
+      "ticker": "CRM",
+      "company": "Salesforce, Inc. Common Stock (CRM) [ST]",
+      "trade_count": 22,
+      "buys": 13,
+      "sells": 9,
+      "unique_traders": 10,
+      "last_trade": "2026-04-06"
+    },
+    {
+      "ticker": "ORCL",
+      "company": "Oracle Corporation Common Stock",
+      "trade_count": 22,
+      "buys": 9,
+      "sells": 13,
+      "unique_traders": 11,
+      "last_trade": "2026-05-07"
+    }
+  ],
+  "performers": [
+    {
+      "trader": "John Fetterman",
+      "scored_trades": 6,
+      "avg_ret_7d": 4.33,
+      "avg_ret_30d": 17.95,
+      "avg_ret_90d": 14.1,
+      "winners_30d": 5,
+      "losers_30d": 0
+    },
+    {
+      "trader": "Maria Elvira Salazar",
+      "scored_trades": 3,
+      "avg_ret_7d": -0.04,
+      "avg_ret_30d": 8.05,
+      "avg_ret_90d": null,
+      "winners_30d": 2,
+      "losers_30d": 1
+    },
+    {
+      "trader": "Marjorie Taylor Greene",
+      "scored_trades": 21,
+      "avg_ret_7d": 2.51,
+      "avg_ret_30d": 4.79,
+      "avg_ret_90d": 14.13,
+      "winners_30d": 14,
+      "losers_30d": 7
+    },
+    {
+      "trader": "Jared Moskowitz",
+      "scored_trades": 15,
+      "avg_ret_7d": 1.89,
+      "avg_ret_30d": 4.69,
+      "avg_ret_90d": 4.6,
+      "winners_30d": 11,
+      "losers_30d": 3
+    },
+    {
+      "trader": "Cleo Fields",
+      "scored_trades": 87,
+      "avg_ret_7d": 1.0,
+      "avg_ret_30d": 4.14,
+      "avg_ret_90d": 10.61,
+      "winners_30d": 59,
+      "losers_30d": 28
+    },
+    {
+      "trader": "Kevin Hern",
+      "scored_trades": 6,
+      "avg_ret_7d": 1.94,
+      "avg_ret_30d": 2.8,
+      "avg_ret_90d": 9.16,
+      "winners_30d": 3,
+      "losers_30d": 3
+    },
+    {
+      "trader": "Thomas H. Kean",
+      "scored_trades": 10,
+      "avg_ret_7d": -0.66,
+      "avg_ret_30d": 2.54,
+      "avg_ret_90d": 6.32,
+      "winners_30d": 4,
+      "losers_30d": 4
+    },
+    {
+      "trader": "Tim Moore",
+      "scored_trades": 14,
+      "avg_ret_7d": 1.54,
+      "avg_ret_30d": 2.53,
+      "avg_ret_90d": 8.96,
+      "winners_30d": 8,
+      "losers_30d": 4
+    },
+    {
+      "trader": "Kelly Louise Morrison",
+      "scored_trades": 5,
+      "avg_ret_7d": 1.37,
+      "avg_ret_30d": 2.4,
+      "avg_ret_90d": -3.09,
+      "winners_30d": 5,
+      "losers_30d": 0
+    },
+    {
+      "trader": "John W Hickenlooper",
+      "scored_trades": 5,
+      "avg_ret_7d": 1.28,
+      "avg_ret_30d": 2.1,
+      "avg_ret_90d": -1.63,
+      "winners_30d": 3,
+      "losers_30d": 1
+    },
+    {
+      "trader": "Dan Newhouse",
+      "scored_trades": 6,
+      "avg_ret_7d": 4.68,
+      "avg_ret_30d": 1.58,
+      "avg_ret_90d": 5.89,
+      "winners_30d": 2,
+      "losers_30d": 4
+    },
+    {
+      "trader": "Ed Case",
+      "scored_trades": 4,
+      "avg_ret_7d": 0.69,
+      "avg_ret_30d": 1.12,
+      "avg_ret_90d": 1.65,
+      "winners_30d": 2,
+      "losers_30d": 0
+    },
+    {
+      "trader": "John Boozman",
+      "scored_trades": 38,
+      "avg_ret_7d": -0.85,
+      "avg_ret_30d": 1.05,
+      "avg_ret_90d": 10.67,
+      "winners_30d": 17,
+      "losers_30d": 16
+    },
+    {
+      "trader": "Lisa McClain",
+      "scored_trades": 177,
+      "avg_ret_7d": 0.52,
+      "avg_ret_30d": 1.03,
+      "avg_ret_90d": 1.41,
+      "winners_30d": 78,
+      "losers_30d": 71
+    },
+    {
+      "trader": "Josh Gottheimer",
+      "scored_trades": 40,
+      "avg_ret_7d": 0.97,
+      "avg_ret_30d": 0.96,
+      "avg_ret_90d": 4.24,
+      "winners_30d": 18,
+      "losers_30d": 18
+    },
+    {
+      "trader": "Angus S King, Jr.",
+      "scored_trades": 15,
+      "avg_ret_7d": -0.61,
+      "avg_ret_30d": 0.86,
+      "avg_ret_90d": 0.7,
+      "winners_30d": 11,
+      "losers_30d": 4
+    },
+    {
+      "trader": "Shelley M Capito",
+      "scored_trades": 24,
+      "avg_ret_7d": -0.77,
+      "avg_ret_30d": 0.83,
+      "avg_ret_90d": 4.2,
+      "winners_30d": 10,
+      "losers_30d": 13
+    },
+    {
+      "trader": "John McGuire",
+      "scored_trades": 8,
+      "avg_ret_7d": 1.93,
+      "avg_ret_30d": 0.75,
+      "avg_ret_90d": 0.11,
+      "winners_30d": 4,
+      "losers_30d": 3
+    },
+    {
+      "trader": "Richard Dean Dr McCormick",
+      "scored_trades": 21,
+      "avg_ret_7d": -0.16,
+      "avg_ret_30d": 0.66,
+      "avg_ret_90d": 1.63,
+      "winners_30d": 8,
+      "losers_30d": 6
+    },
+    {
+      "trader": "Dwight Evans",
+      "scored_trades": 3,
+      "avg_ret_7d": 0.09,
+      "avg_ret_30d": 0.33,
+      "avg_ret_90d": 10.32,
+      "winners_30d": 2,
+      "losers_30d": 1
+    }
+  ],
+  "recent_trades": [
+    {
+      "trader": "Steve Cohen",
+      "chamber": "House",
+      "ticker": "SONY",
+      "company": "Sony Group Corporation American P 12/26/2026 01/21/2026 $1,001 - $15,000",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-12-26",
+      "filed_date": "2026-02-09",
+      "disclosure_lag": -320
+    },
+    {
+      "trader": "Jake Auchincloss",
+      "chamber": "House",
+      "ticker": "STT",
+      "company": "State Street Corporation Common Stock (STT) [ST]",
+      "trade_type": "sell",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "trade_date": "2026-05-18",
+      "filed_date": "2026-05-22",
+      "disclosure_lag": 4
+    },
+    {
+      "trader": "Tim Moore",
+      "chamber": "House",
+      "ticker": "T",
+      "company": "AT&T Inc. (T) [ST] P 05/18/2026 05/18/2026 $15,001 -",
+      "trade_type": "buy",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "trade_date": "2026-05-18",
+      "filed_date": "2026-05-19",
+      "disclosure_lag": 1
+    },
+    {
+      "trader": "David J. Taylor",
+      "chamber": "House",
+      "ticker": "PH",
+      "company": "Parker-Hannifin Corporation P 05/15/2026 05/28/2026 $1,001 - $15,000",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-15",
+      "filed_date": "2026-05-28",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "David J. Taylor",
+      "chamber": "House",
+      "ticker": "MEDP",
+      "company": "Medpace Holdings, Inc. - Common P 05/15/2026 05/28/2026 $1,001 - $15,000",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-15",
+      "filed_date": "2026-05-28",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "David J. Taylor",
+      "chamber": "House",
+      "ticker": "HD",
+      "company": "Home Depot, Inc. (HD) [ST] P 05/15/2026 05/28/2026 $1,001 - $15,000",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-15",
+      "filed_date": "2026-05-28",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "David J. Taylor",
+      "chamber": "House",
+      "ticker": "T",
+      "company": "AT&T Inc. (T) [ST] P 05/15/2026 05/28/2026 $1,001 - $15,000",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-15",
+      "filed_date": "2026-05-28",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "David J. Taylor",
+      "chamber": "House",
+      "ticker": "AAPL",
+      "company": "Apple Inc. - Common Stock (AAPL) [ST]",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-15",
+      "filed_date": "2026-05-28",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "David J. Taylor",
+      "chamber": "House",
+      "ticker": "GOOGL",
+      "company": "Alphabet Inc. - Class A Common Stock (GOOGL) [ST]",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-15",
+      "filed_date": "2026-05-28",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "Dwight Evans",
+      "chamber": "House",
+      "ticker": "AMT",
+      "company": "American Tower Corporation S 05/11/2026 05/14/2026 $1,001 - $15,000",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-11",
+      "filed_date": "2026-05-15",
+      "disclosure_lag": 4
+    },
+    {
+      "trader": "Sheldon Whitehouse",
+      "chamber": "Senate",
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation - Common Stock",
+      "trade_type": "sell",
+      "amount_min": 100001.0,
+      "amount_max": 250000.0,
+      "trade_date": "2026-05-08",
+      "filed_date": "2026-06-02",
+      "disclosure_lag": 25
+    },
+    {
+      "trader": "Tim Moore",
+      "chamber": "House",
+      "ticker": "RYCEY",
+      "company": "ROLLS ROYCE HLDGS S/ADR P 05/07/2026 05/08/2026 $1,001 - $15,000",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-07",
+      "filed_date": "2026-05-19",
+      "disclosure_lag": 12
+    },
+    {
+      "trader": "Tim Moore",
+      "chamber": "House",
+      "ticker": "IHG",
+      "company": "Intercontinental Hotels Group American Depositary Shares (IHG) [ST]",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-07",
+      "filed_date": "2026-05-19",
+      "disclosure_lag": 12
+    },
+    {
+      "trader": "Sara Jacobs",
+      "chamber": "House",
+      "ticker": "QCOM",
+      "company": "QUALCOMM Incorporated - Common Stock (QCOM) [ST]",
+      "trade_type": "sell",
+      "amount_min": 500001.0,
+      "amount_max": 1000000.0,
+      "trade_date": "2026-05-07",
+      "filed_date": "2026-05-20",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "Dwight Evans",
+      "chamber": "House",
+      "ticker": "PWR",
+      "company": "Quanta Services, Inc. Common Stock (PWR) [ST]",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-07",
+      "filed_date": "2026-05-15",
+      "disclosure_lag": 8
+    },
+    {
+      "trader": "Dwight Evans",
+      "chamber": "House",
+      "ticker": "TMO",
+      "company": "Thermo Fisher Scientific Inc S (partial) 05/07/2026 05/14/2026 $1,001 - $15,000",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-07",
+      "filed_date": "2026-05-15",
+      "disclosure_lag": 8
+    },
+    {
+      "trader": "Sheldon Whitehouse",
+      "chamber": "Senate",
+      "ticker": "ORCL",
+      "company": "Oracle Corporation Common Stock",
+      "trade_type": "sell",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "trade_date": "2026-05-07",
+      "filed_date": "2026-06-02",
+      "disclosure_lag": 26
+    },
+    {
+      "trader": "Dwight Evans",
+      "chamber": "House",
+      "ticker": "INTC",
+      "company": "Intel Corporation - Common Stock S (partial) 05/07/2026 05/14/2026 $1,001 - $15,000",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-07",
+      "filed_date": "2026-05-15",
+      "disclosure_lag": 8
+    },
+    {
+      "trader": "Tina Smith",
+      "chamber": "Senate",
+      "ticker": "DXCM",
+      "company": "DexCom, Inc. - Common Stock",
+      "trade_type": "sell",
+      "amount_min": 100001.0,
+      "amount_max": 250000.0,
+      "trade_date": "2026-05-07",
+      "filed_date": "2026-05-10",
+      "disclosure_lag": 3
+    },
+    {
+      "trader": "Tina Smith",
+      "chamber": "Senate",
+      "ticker": "PODD",
+      "company": "Insulet Corporation - Common Stock",
+      "trade_type": "sell",
+      "amount_min": 100001.0,
+      "amount_max": 250000.0,
+      "trade_date": "2026-05-07",
+      "filed_date": "2026-05-10",
+      "disclosure_lag": 3
+    },
+    {
+      "trader": "Bernie Moreno",
+      "chamber": "Senate",
+      "ticker": "ETOR",
+      "company": "eToro Group Ltd. - Class A Common Shares",
+      "trade_type": "sell",
+      "amount_min": 100001.0,
+      "amount_max": 250000.0,
+      "trade_date": "2026-05-06",
+      "filed_date": "2026-05-22",
+      "disclosure_lag": 16
+    },
+    {
+      "trader": "Brian Babin",
+      "chamber": "House",
+      "ticker": "WDS",
+      "company": "Woodside Energy Group Limited American Depositary Shares, each representing one Ordinary Share (WDS) [ST]",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-05",
+      "filed_date": "2026-05-18",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "Brian Babin",
+      "chamber": "House",
+      "ticker": "WTSHF",
+      "company": "WESTSHORE TERM INVST CP (WTSHF) [ST]",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-05",
+      "filed_date": "2026-05-18",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "Brian Babin",
+      "chamber": "House",
+      "ticker": "IAG",
+      "company": "Iamgold Corporation Ordinary Shares S 05/05/2026 05/08/2026 $1,001 - $15,000",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-05",
+      "filed_date": "2026-05-18",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "Brian Babin",
+      "chamber": "House",
+      "ticker": "HII",
+      "company": "Huntington Ingalls Industries, Inc. Common Stock (HII) [ST]",
+      "trade_type": "sell",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "trade_date": "2026-05-05",
+      "filed_date": "2026-05-18",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "Brian Babin",
+      "chamber": "House",
+      "ticker": "FIP",
+      "company": "FTAI Infrastructure Inc. - Common S 05/05/2026 05/08/2026 $1,001 - $15,000",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-05",
+      "filed_date": "2026-05-18",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "Brian Babin",
+      "chamber": "House",
+      "ticker": "FTAI",
+      "company": "FTAI Aviation Ltd. - Common Stock (FTAI) [ST]",
+      "trade_type": "sell",
+      "amount_min": 50001.0,
+      "amount_max": 100000.0,
+      "trade_date": "2026-05-05",
+      "filed_date": "2026-05-18",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "Brian Babin",
+      "chamber": "House",
+      "ticker": "ET",
+      "company": "Energy Transfer LP Common Units S (partial) 05/05/2026 05/08/2026 $1,001 - $15,000",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-05",
+      "filed_date": "2026-05-18",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "Brian Babin",
+      "chamber": "House",
+      "ticker": "CODI",
+      "company": "D/B/A Compass Diversified Holdings S 05/05/2026 05/08/2026 $1,001 - $15,000",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-05",
+      "filed_date": "2026-05-18",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "Brian Babin",
+      "chamber": "House",
+      "ticker": "ENB",
+      "company": "Enbridge Inc Common Stock (ENB) [ST]",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-05",
+      "filed_date": "2026-05-18",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "Brian Babin",
+      "chamber": "House",
+      "ticker": "RRC",
+      "company": "Range Resources Corporation Common Stock (RRC) [ST]",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-05",
+      "filed_date": "2026-05-18",
+      "disclosure_lag": 13
+    },
+    {
+      "trader": "Gilbert Cisneros",
+      "chamber": "House",
+      "ticker": "W",
+      "company": "Wayfair Inc. Class A Common Stock (W) [ST]",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-01",
+      "filed_date": "2026-05-08",
+      "disclosure_lag": 7
+    },
+    {
+      "trader": "Gilbert Cisneros",
+      "chamber": "House",
+      "ticker": "SSNC",
+      "company": "SS&C Technologies Holdings, Inc. - Common Stock (SSNC) [ST]",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-01",
+      "filed_date": "2026-05-08",
+      "disclosure_lag": 7
+    },
+    {
+      "trader": "Gilbert Cisneros",
+      "chamber": "House",
+      "ticker": "ST",
+      "company": "Sensata Technologies Holding plc P 05/01/2026 05/07/2026 $1,001 - $15,000",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-01",
+      "filed_date": "2026-05-08",
+      "disclosure_lag": 7
+    },
+    {
+      "trader": "Maria Elvira Salazar",
+      "chamber": "House",
+      "ticker": "CARR",
+      "company": "Carrier Global Corporation Common Stock (CARR) [ST]",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-01",
+      "filed_date": "2026-05-08",
+      "disclosure_lag": 7
+    },
+    {
+      "trader": "Gilbert Cisneros",
+      "chamber": "House",
+      "ticker": "STE",
+      "company": "STERIS plc (STE) [ST]",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-01",
+      "filed_date": "2026-05-08",
+      "disclosure_lag": 7
+    },
+    {
+      "trader": "Gilbert Cisneros",
+      "chamber": "House",
+      "ticker": "DASH",
+      "company": "DoorDash, Inc. - Common Stock P 05/01/2026 05/07/2026 $1,001 - $15,000",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-01",
+      "filed_date": "2026-05-08",
+      "disclosure_lag": 7
+    },
+    {
+      "trader": "Gilbert Cisneros",
+      "chamber": "House",
+      "ticker": "FLEX",
+      "company": "Flex Ltd. - Ordinary Shares (FLEX) [ST]",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-01",
+      "filed_date": "2026-05-08",
+      "disclosure_lag": 7
+    },
+    {
+      "trader": "Gilbert Cisneros",
+      "chamber": "House",
+      "ticker": "RVTY",
+      "company": "Revvity, Inc. Common Stock (RVTY) [ST]",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-01",
+      "filed_date": "2026-05-08",
+      "disclosure_lag": 7
+    },
+    {
+      "trader": "Gilbert Cisneros",
+      "chamber": "House",
+      "ticker": "LPLA",
+      "company": "LPL Financial Holdings Inc. - P 05/01/2026 05/07/2026 $1,001 - $15,000",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-05-01",
+      "filed_date": "2026-05-08",
+      "disclosure_lag": 7
+    },
+    {
+      "trader": "April McClain Delaney",
+      "chamber": "House",
+      "ticker": "SCI",
+      "company": "Service Corporation International Common Stock (SCI) [ST]",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-04-30",
+      "filed_date": "2026-05-06",
+      "disclosure_lag": 6
+    },
+    {
+      "trader": "April McClain Delaney",
+      "chamber": "House",
+      "ticker": "STE",
+      "company": "DC STERIS plc (STE) [ST] P 04/30/2026 05/01/2026 $1,001 - $15,000",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-04-30",
+      "filed_date": "2026-05-06",
+      "disclosure_lag": 6
+    },
+    {
+      "trader": "April McClain Delaney",
+      "chamber": "House",
+      "ticker": "CLH",
+      "company": "Clean Harbors, Inc. Common Stock (CLH) [ST]",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-04-30",
+      "filed_date": "2026-05-06",
+      "disclosure_lag": 6
+    },
+    {
+      "trader": "April McClain Delaney",
+      "chamber": "House",
+      "ticker": "MKL",
+      "company": "DC Markel Group Inc. Common Stock P 04/30/2026 05/01/2026 $1,001 - $15,000",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-04-30",
+      "filed_date": "2026-05-06",
+      "disclosure_lag": 6
+    },
+    {
+      "trader": "Gilbert Cisneros",
+      "chamber": "House",
+      "ticker": "SSNC",
+      "company": "SS&C Technologies Holdings, Inc. - S (partial) 04/29/2026 05/07/2026 $1,001 - $15,000",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-04-29",
+      "filed_date": "2026-05-08",
+      "disclosure_lag": 9
+    },
+    {
+      "trader": "Gilbert Cisneros",
+      "chamber": "House",
+      "ticker": "GIL",
+      "company": "Gildan Activewear, Inc. Class A Sub. Vot. Common Stock (GIL) [ST]",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-04-29",
+      "filed_date": "2026-05-08",
+      "disclosure_lag": 9
+    },
+    {
+      "trader": "April McClain Delaney",
+      "chamber": "House",
+      "ticker": "PKG",
+      "company": "Packaging Corporation of America Common Stock (PKG) [ST]",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-04-29",
+      "filed_date": "2026-05-06",
+      "disclosure_lag": 7
+    },
+    {
+      "trader": "April McClain Delaney",
+      "chamber": "House",
+      "ticker": "TDG",
+      "company": "Transdigm Group Incorporated Common Stock (TDG) [ST]",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-04-29",
+      "filed_date": "2026-05-06",
+      "disclosure_lag": 7
+    },
+    {
+      "trader": "Gilbert Cisneros",
+      "chamber": "House",
+      "ticker": "BBIO",
+      "company": "BridgeBio Pharma, Inc. - Common P 04/29/2026 05/07/2026 $1,001 - $15,000",
+      "trade_type": "buy",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-04-29",
+      "filed_date": "2026-05-08",
+      "disclosure_lag": 9
+    },
+    {
+      "trader": "Thomas H. Kean",
+      "chamber": "House",
+      "ticker": "ADI",
+      "company": "Analog Devices, Inc. - Common Stock S (partial) 04/29/2026 05/17/2026 $1,001 - $15,000",
+      "trade_type": "sell",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "trade_date": "2026-04-29",
+      "filed_date": "2026-05-22",
+      "disclosure_lag": 23
+    }
+  ],
+  "late_filers": [
+    {
+      "trader": "Lisa McClain",
+      "chamber": "House",
+      "total_trades": 1236,
+      "late_count": 455,
+      "avg_lag": 47.5,
+      "worst_lag": 520
+    },
+    {
+      "trader": "Valerie Hoyle",
+      "chamber": "House",
+      "total_trades": 347,
+      "late_count": 201,
+      "avg_lag": 149.1,
+      "worst_lag": 408
+    },
+    {
+      "trader": "Julia Letlow",
+      "chamber": "House",
+      "total_trades": 198,
+      "late_count": 161,
+      "avg_lag": 249.1,
+      "worst_lag": 447
+    },
+    {
+      "trader": "Sheri Biggs",
+      "chamber": "House",
+      "total_trades": 62,
+      "late_count": 61,
+      "avg_lag": 198.3,
+      "worst_lag": 201
+    },
+    {
+      "trader": "Ritchie John Torres",
+      "chamber": "House",
+      "total_trades": 103,
+      "late_count": 57,
+      "avg_lag": 192.9,
+      "worst_lag": 328
+    },
+    {
+      "trader": "Markwayne Mullin",
+      "chamber": "Senate",
+      "total_trades": 157,
+      "late_count": 52,
+      "avg_lag": 223.6,
+      "worst_lag": 953
+    },
+    {
+      "trader": "Scott Scott Franklin",
+      "chamber": "House",
+      "total_trades": 47,
+      "late_count": 27,
+      "avg_lag": 209.1,
+      "worst_lag": 520
+    },
+    {
+      "trader": "Jonathan Jackson",
+      "chamber": "House",
+      "total_trades": 68,
+      "late_count": 25,
+      "avg_lag": 74.3,
+      "worst_lag": 175
+    },
+    {
+      "trader": "Katie Britt",
+      "chamber": "Senate",
+      "total_trades": 23,
+      "late_count": 22,
+      "avg_lag": 217.1,
+      "worst_lag": 287
+    },
+    {
+      "trader": "Richard Dean Dr McCormick",
+      "chamber": "House",
+      "total_trades": 59,
+      "late_count": 22,
+      "avg_lag": 359.8,
+      "worst_lag": 917
+    },
+    {
+      "trader": "John Boozman",
+      "chamber": "Senate",
+      "total_trades": 206,
+      "late_count": 17,
+      "avg_lag": 39.2,
+      "worst_lag": 418
+    },
+    {
+      "trader": "Austin Scott",
+      "chamber": "House",
+      "total_trades": 15,
+      "late_count": 14,
+      "avg_lag": 218.6,
+      "worst_lag": 394
+    },
+    {
+      "trader": "Daniel Meuser",
+      "chamber": "House",
+      "total_trades": 12,
+      "late_count": 7,
+      "avg_lag": 133.3,
+      "worst_lag": 316
+    },
+    {
+      "trader": "Gilbert Cisneros",
+      "chamber": "House",
+      "total_trades": 924,
+      "late_count": 7,
+      "avg_lag": 26.0,
+      "worst_lag": 47
+    },
+    {
+      "trader": "Tim Moore",
+      "chamber": "House",
+      "total_trades": 62,
+      "late_count": 5,
+      "avg_lag": 22.1,
+      "worst_lag": 72
+    }
+  ],
+  "monthly_flow": [
+    {
+      "month": "2015-05",
+      "buys": 2,
+      "sells": 0,
+      "total": 2
+    },
+    {
+      "month": "2023-01",
+      "buys": 10,
+      "sells": 0,
+      "total": 10
+    },
+    {
+      "month": "2023-03",
+      "buys": 22,
+      "sells": 0,
+      "total": 22
+    },
+    {
+      "month": "2023-10",
+      "buys": 0,
+      "sells": 1,
+      "total": 1
+    },
+    {
+      "month": "2023-12",
+      "buys": 0,
+      "sells": 10,
+      "total": 10
+    },
+    {
+      "month": "2024-01",
+      "buys": 17,
+      "sells": 13,
+      "total": 30
+    },
+    {
+      "month": "2024-02",
+      "buys": 1,
+      "sells": 0,
+      "total": 1
+    },
+    {
+      "month": "2024-03",
+      "buys": 1,
+      "sells": 0,
+      "total": 1
+    },
+    {
+      "month": "2024-04",
+      "buys": 0,
+      "sells": 1,
+      "total": 1
+    },
+    {
+      "month": "2024-06",
+      "buys": 3,
+      "sells": 2,
+      "total": 5
+    },
+    {
+      "month": "2024-07",
+      "buys": 0,
+      "sells": 6,
+      "total": 6
+    },
+    {
+      "month": "2024-08",
+      "buys": 24,
+      "sells": 0,
+      "total": 24
+    },
+    {
+      "month": "2024-09",
+      "buys": 52,
+      "sells": 2,
+      "total": 54
+    },
+    {
+      "month": "2024-10",
+      "buys": 167,
+      "sells": 5,
+      "total": 172
+    },
+    {
+      "month": "2024-11",
+      "buys": 8,
+      "sells": 4,
+      "total": 12
+    },
+    {
+      "month": "2024-12",
+      "buys": 40,
+      "sells": 4,
+      "total": 44
+    },
+    {
+      "month": "2025-01",
+      "buys": 17,
+      "sells": 14,
+      "total": 31
+    },
+    {
+      "month": "2025-02",
+      "buys": 9,
+      "sells": 18,
+      "total": 27
+    },
+    {
+      "month": "2025-03",
+      "buys": 25,
+      "sells": 74,
+      "total": 99
+    },
+    {
+      "month": "2025-04",
+      "buys": 39,
+      "sells": 16,
+      "total": 55
+    },
+    {
+      "month": "2025-05",
+      "buys": 132,
+      "sells": 201,
+      "total": 333
+    },
+    {
+      "month": "2025-06",
+      "buys": 365,
+      "sells": 227,
+      "total": 592
+    },
+    {
+      "month": "2025-07",
+      "buys": 192,
+      "sells": 206,
+      "total": 398
+    },
+    {
+      "month": "2025-08",
+      "buys": 195,
+      "sells": 231,
+      "total": 426
+    },
+    {
+      "month": "2025-09",
+      "buys": 123,
+      "sells": 278,
+      "total": 401
+    },
+    {
+      "month": "2025-10",
+      "buys": 303,
+      "sells": 371,
+      "total": 674
+    },
+    {
+      "month": "2025-11",
+      "buys": 198,
+      "sells": 142,
+      "total": 340
+    },
+    {
+      "month": "2025-12",
+      "buys": 144,
+      "sells": 204,
+      "total": 348
+    },
+    {
+      "month": "2026-01",
+      "buys": 156,
+      "sells": 119,
+      "total": 275
+    },
+    {
+      "month": "2026-02",
+      "buys": 122,
+      "sells": 159,
+      "total": 281
+    },
+    {
+      "month": "2026-03",
+      "buys": 189,
+      "sells": 115,
+      "total": 304
+    },
+    {
+      "month": "2026-04",
+      "buys": 80,
+      "sells": 105,
+      "total": 185
+    },
+    {
+      "month": "2026-05",
+      "buys": 14,
+      "sells": 25,
+      "total": 39
+    },
+    {
+      "month": "2026-12",
+      "buys": 1,
+      "sells": 0,
+      "total": 1
+    }
+  ],
+  "chamber_breakdown": [
+    {
+      "chamber": "House",
+      "trades": 4618,
+      "buys": 2354,
+      "sells": 2264,
+      "avg_lag": 65.9,
+      "traders": 73
+    },
+    {
+      "chamber": "Senate",
+      "trades": 586,
+      "buys": 297,
+      "sells": 289,
+      "avg_lag": 91.8,
+      "traders": 22
+    }
+  ],
+  "ticker_performance": [
+    {
+      "ticker": "PLTR",
+      "company": "Palantir Technologies Inc. - Class A Common Stock (PLTR) [ST]",
+      "scored": 20,
+      "avg_ret_30d": 3.48,
+      "winners": 12,
+      "losers": 5,
+      "traders": 6
+    },
+    {
+      "ticker": "ASML",
+      "company": "ASML Holding N.V. - New York P 03/31/2026 03/31/2026 $1,001 - $15,000",
+      "scored": 19,
+      "avg_ret_30d": 3.05,
+      "winners": 10,
+      "losers": 5,
+      "traders": 7
+    },
+    {
+      "ticker": "GOOG",
+      "company": "Alphabet Inc. - Class C Capital Stock",
+      "scored": 40,
+      "avg_ret_30d": 3.04,
+      "winners": 18,
+      "losers": 15,
+      "traders": 13
+    },
+    {
+      "ticker": "T",
+      "company": "AT&T Inc. (T) [ST] P 05/18/2026 05/18/2026 $15,001 -",
+      "scored": 21,
+      "avg_ret_30d": 2.91,
+      "winners": 12,
+      "losers": 5,
+      "traders": 11
+    },
+    {
+      "ticker": "XOM",
+      "company": "Exxon Mobil Corporation Common Stock (XOM) [ST]",
+      "scored": 19,
+      "avg_ret_30d": 2.31,
+      "winners": 10,
+      "losers": 5,
+      "traders": 10
+    },
+    {
+      "ticker": "UPS",
+      "company": "United Parcel Service, Inc. Common S (partial) 03/13/2026 04/06/2026 $1,001 - $15,000",
+      "scored": 22,
+      "avg_ret_30d": 2.26,
+      "winners": 13,
+      "losers": 7,
+      "traders": 12
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom Inc. - Common Stock S 04/27/2026 05/01/2026 $1,001 - $15,000",
+      "scored": 41,
+      "avg_ret_30d": 1.7,
+      "winners": 18,
+      "losers": 15,
+      "traders": 14
+    },
+    {
+      "ticker": "TSM",
+      "company": "Taiwan Semiconductor P 04/09/2026 04/09/2026 $1,001 - $15,000",
+      "scored": 31,
+      "avg_ret_30d": 1.54,
+      "winners": 15,
+      "losers": 9,
+      "traders": 8
+    },
+    {
+      "ticker": "UNH",
+      "company": "UnitedHealth Group Incorporated Common Stock (UNH) [ST]",
+      "scored": 52,
+      "avg_ret_30d": 1.54,
+      "winners": 22,
+      "losers": 14,
+      "traders": 21
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation - Common Stock",
+      "scored": 77,
+      "avg_ret_30d": 1.36,
+      "winners": 38,
+      "losers": 22,
+      "traders": 20
+    },
+    {
+      "ticker": "LLY",
+      "company": "Eli Lilly and Company Common Stock (LLY) [ST]",
+      "scored": 32,
+      "avg_ret_30d": 1.2,
+      "winners": 16,
+      "losers": 9,
+      "traders": 13
+    },
+    {
+      "ticker": "PEP",
+      "company": "PepsiCo, Inc. - Common Stock",
+      "scored": 24,
+      "avg_ret_30d": 1.14,
+      "winners": 12,
+      "losers": 9,
+      "traders": 14
+    },
+    {
+      "ticker": "ETN",
+      "company": "Eaton Corporation, PLC Ordinary Shares (ETN) [ST]",
+      "scored": 24,
+      "avg_ret_30d": 1.11,
+      "winners": 9,
+      "losers": 10,
+      "traders": 11
+    },
+    {
+      "ticker": "VZ",
+      "company": "Verizon Communications Inc. S 04/23/2026 04/23/2026 $1,001 - $15,000",
+      "scored": 19,
+      "avg_ret_30d": 0.71,
+      "winners": 10,
+      "losers": 7,
+      "traders": 11
+    },
+    {
+      "ticker": "META",
+      "company": "Meta Platforms, Inc. - Class A Common Stock",
+      "scored": 42,
+      "avg_ret_30d": 0.69,
+      "winners": 18,
+      "losers": 12,
+      "traders": 14
+    }
+  ],
+  "clusters": [
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft Corporation - Common Stock (MSFT) [ST]",
+      "trade_type": "buy",
+      "trader_count": 4,
+      "traders": [
+        "Jefferson Shreve",
+        "Josh Gottheimer",
+        "Julia Letlow",
+        "Rob Bresnahan"
+      ],
+      "trade_count": 4,
+      "date_range": "2025-05-08 \u2192 2025-05-21",
+      "amount_est": "$503,004 \u2013 $1,045,000"
+    },
+    {
+      "ticker": "NVDA",
+      "company": "Nvidia Corp",
+      "trade_type": "buy",
+      "trader_count": 4,
+      "traders": [
+        "Jefferson Shreve",
+        "John Boozman",
+        "Katie Britt",
+        "Rob Bresnahan"
+      ],
+      "trade_count": 4,
+      "date_range": "2025-04-30 \u2192 2025-05-13",
+      "amount_est": "$103,004 \u2013 $295,000"
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+      "trade_type": "buy",
+      "trader_count": 4,
+      "traders": [
+        "Valerie Hoyle",
+        "Lisa McClain",
+        "Rob Bresnahan",
+        "Cleo Fields"
+      ],
+      "trade_count": 4,
+      "date_range": "2025-05-29 \u2192 2025-06-09",
+      "amount_est": "$18,004 \u2013 $95,000"
+    },
+    {
+      "ticker": "META",
+      "company": "Meta Platforms, Inc. - Class A Common Stock (META) [ST]",
+      "trade_type": "buy",
+      "trader_count": 4,
+      "traders": [
+        "Angus S King, Jr.",
+        "Lisa McClain",
+        "Shelley M Capito",
+        "Cleo Fields"
+      ],
+      "trade_count": 4,
+      "date_range": "2025-07-16 \u2192 2025-07-29",
+      "amount_est": "$53,004 \u2013 $145,000"
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom Inc. - Common Stock (AVGO) [ST]",
+      "trade_type": "buy",
+      "trader_count": 4,
+      "traders": [
+        "Valerie Hoyle",
+        "John Boozman",
+        "Rob Bresnahan",
+        "Lisa McClain"
+      ],
+      "trade_count": 4,
+      "date_range": "2025-06-06 \u2192 2025-06-11",
+      "amount_est": "$4,004 \u2013 $60,000"
+    },
+    {
+      "ticker": "V",
+      "company": "SP Visa Inc. (V) [ST] P 10/24/2025 11/01/2025 $1,001 - $15,000",
+      "trade_type": "buy",
+      "trader_count": 4,
+      "traders": [
+        "Katie Britt",
+        "Lisa McClain",
+        "Byron Donalds",
+        "Richard Dean Dr McCormick"
+      ],
+      "trade_count": 4,
+      "date_range": "2025-10-24 \u2192 2025-11-07",
+      "amount_est": "$4,004 \u2013 $60,000"
+    },
+    {
+      "ticker": "UNH",
+      "company": "Unitedhealth Group Inc",
+      "trade_type": "sell",
+      "trader_count": 4,
+      "traders": [
+        "Jefferson Shreve",
+        "Valerie Hoyle",
+        "David J. Taylor",
+        "Katie Britt"
+      ],
+      "trade_count": 4,
+      "date_range": "2025-04-30 \u2192 2025-05-14",
+      "amount_est": "$18,004 \u2013 $95,000"
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft Corp",
+      "trade_type": "sell",
+      "trader_count": 4,
+      "traders": [
+        "Richard Dean Dr McCormick",
+        "Shelley M Capito",
+        "Lisa McClain",
+        "Sheldon Whitehouse"
+      ],
+      "trade_count": 4,
+      "date_range": "2025-09-04 \u2192 2025-09-18",
+      "amount_est": "$32,004 \u2013 $130,000"
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft Corporation - Common S (partial) 01/23/2026 02/05/2026 $1,001 - $15,000",
+      "trade_type": "sell",
+      "trader_count": 4,
+      "traders": [
+        "Josh Gottheimer",
+        "John McGuire",
+        "Julia Letlow",
+        "Thomas H. Kean"
+      ],
+      "trade_count": 4,
+      "date_range": "2026-01-23 \u2192 2026-02-02",
+      "amount_est": "$4,004 \u2013 $60,000"
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft Corporation - Common Stock (MSFT) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Angus S King, Jr.",
+        "Lisa McClain",
+        "Cleo Fields"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-07-16 \u2192 2025-07-21",
+      "amount_est": "$17,003 \u2013 $80,000"
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft Corporation - Common P 10/24/2025 10/27/2025 $1,001 - $15,000",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Markwayne Mullin",
+        "Marjorie Taylor Greene",
+        "Lisa McClain"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-10-24 \u2192 2025-11-03",
+      "amount_est": "$266,003 \u2013 $565,000"
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft Corporation - Common Stock (MSFT) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "David J. Taylor",
+        "John Boozman",
+        "Cleo Fields"
+      ],
+      "trade_count": 3,
+      "date_range": "2026-02-26 \u2192 2026-03-12",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft Corporation - Common Stock (MSFT) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Gilbert Cisneros",
+        "John Fetterman",
+        "Richard Dean Dr McCormick"
+      ],
+      "trade_count": 3,
+      "date_range": "2026-03-13 \u2192 2026-03-27",
+      "amount_est": "$17,003 \u2013 $80,000"
+    },
+    {
+      "ticker": "UNH",
+      "company": "Unitedhealth Group Inc",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Julia Letlow",
+        "Valerie Hoyle",
+        "Katie Britt"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-04-14 \u2192 2025-04-22",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "HD",
+      "company": "Home Depot, Inc. (HD) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Gilbert Cisneros",
+        "David J. Taylor",
+        "Richard Dean Dr McCormick"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-11-05 \u2192 2025-11-18",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "HD",
+      "company": "Home Depot, Inc. (HD) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "David J. Taylor",
+        "Richard Dean Dr McCormick",
+        "Lloyd Doggett"
+      ],
+      "trade_count": 3,
+      "date_range": "2026-03-12 \u2192 2026-03-26",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation - Common Stock P 05/23/2025 05/23/2025 $1,001 - $15,000",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Valerie Hoyle",
+        "Rob Bresnahan",
+        "Cleo Fields"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-05-23 \u2192 2025-06-06",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "NVDA",
+      "company": "SP NVIDIA Corporation - Common Stock P 06/17/2025 08/13/2025 $1,001 - $15,000",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Josh Gottheimer",
+        "Lisa McClain",
+        "Cleo Fields"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-06-17 \u2192 2025-06-25",
+      "amount_est": "$52,003 \u2013 $130,000"
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Gilbert Cisneros",
+        "Lisa McClain",
+        "Cleo Fields"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-10-17 \u2192 2025-10-30",
+      "amount_est": "$116,003 \u2013 $315,000"
+    },
+    {
+      "ticker": "META",
+      "company": "Meta Platforms, Inc. - Class A Common Stock (META) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Gilbert Cisneros",
+        "John Boozman",
+        "Lisa McClain"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-10-17 \u2192 2025-10-31",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple Inc. - Common Stock (AAPL) [ST]",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "David J. Taylor",
+        "Katie Britt",
+        "Lisa McClain"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-10-30 \u2192 2025-11-07",
+      "amount_est": "$17,003 \u2013 $80,000"
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple Inc",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Nancy Pelosi",
+        "Shelley M Capito",
+        "Thomas H Tuberville"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-12-16 \u2192 2025-12-24",
+      "amount_est": "$5,051,003 \u2013 $25,115,000"
+    },
+    {
+      "ticker": "GOOG",
+      "company": "JT Alphabet Inc. - Class C Capital Stock P 10/27/2025 11/04/2025 $1,001 - $15,000",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Lisa McClain",
+        "Cleo Fields",
+        "Julie Johnson"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-10-27 \u2192 2025-10-30",
+      "amount_est": "$52,003 \u2013 $130,000"
+    },
+    {
+      "ticker": "BRK.B",
+      "company": "Berkshire Hathaway Inc. New Common Stock (BRK.B) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Gilbert Cisneros",
+        "Marjorie Taylor Greene",
+        "Lisa McClain"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-10-17 \u2192 2025-10-30",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "UPS",
+      "company": "United Parcel Service, Inc. Common Stock (UPS) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Dan Newhouse",
+        "Marjorie Taylor Greene",
+        "Lisa McClain"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-08-04 \u2192 2025-08-18",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "SP Alphabet Inc. - Class A Common P 06/24/2025 08/13/2025 $1,001 - $15,000",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Julia Letlow",
+        "Valerie Hoyle",
+        "Lisa McClain"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-06-24 \u2192 2025-07-02",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "PG",
+      "company": "Procter & Gamble Company (PG) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Gilbert Cisneros",
+        "Marjorie Taylor Greene",
+        "Richard Dean Dr McCormick"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-11-05 \u2192 2025-11-18",
+      "amount_est": "$17,003 \u2013 $80,000"
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Gilbert Cisneros",
+        "Daniel Meuser",
+        "Tim Moore"
+      ],
+      "trade_count": 3,
+      "date_range": "2026-03-24 \u2192 2026-03-25",
+      "amount_est": "$17,003 \u2013 $80,000"
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Valerie Hoyle",
+        "Lisa McClain",
+        "Cleo Fields"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-06-06 \u2192 2025-06-09",
+      "amount_est": "$52,003 \u2013 $130,000"
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Valerie Hoyle",
+        "Lisa McClain",
+        "Cleo Fields"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-09-10 \u2192 2025-09-11",
+      "amount_est": "$52,003 \u2013 $130,000"
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Gilbert Cisneros",
+        "David J. Taylor",
+        "Jonathan Jackson"
+      ],
+      "trade_count": 3,
+      "date_range": "2026-01-29 \u2192 2026-02-05",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "UNH",
+      "company": "UnitedHealth Group Incorporated Common Stock (UNH) [ST]",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Julia Letlow",
+        "David J. Taylor",
+        "Jared Moskowitz"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-05-14 \u2192 2025-05-27",
+      "amount_est": "$17,003 \u2013 $80,000"
+    },
+    {
+      "ticker": "UNH",
+      "company": "Unitedhealth Group Inc",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "John Boozman",
+        "Shelley M Capito",
+        "Lisa McClain"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-06-11 \u2192 2025-06-24",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "UNH",
+      "company": "UnitedHealth Group Incorporated Common Stock (UNH) [ST]",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Gilbert Cisneros",
+        "Lisa McClain",
+        "Julie Johnson"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-10-30 \u2192 2025-11-13",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft Corporation - Common Stock (MSFT) [ST]",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Valerie Hoyle",
+        "Kevin Hern",
+        "Thomas H Tuberville"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-09-23 \u2192 2025-10-07",
+      "amount_est": "$45,003 \u2013 $150,000"
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft Corp",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Gilbert Cisneros",
+        "Shelley M Capito",
+        "Julie Johnson"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-12-16 \u2192 2025-12-19",
+      "amount_est": "$17,003 \u2013 $80,000"
+    },
+    {
+      "ticker": "INTU",
+      "company": "Intuit Inc. - Common Stock (INTU) [ST]",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Josh Gottheimer",
+        "Richard W. Allen",
+        "Markwayne Mullin"
+      ],
+      "trade_count": 3,
+      "date_range": "2026-02-18 \u2192 2026-02-25",
+      "amount_est": "$31,003 \u2013 $115,000"
+    },
+    {
+      "ticker": "MDLZ",
+      "company": "Mondelez Intl Inc",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Gilbert Cisneros",
+        "John Boozman",
+        "Julie Johnson"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-07-31 \u2192 2025-08-14",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "DEO",
+      "company": "Diageo plc Common Stock (DEO) [ST]",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Josh Gottheimer",
+        "Valerie Hoyle",
+        "Lisa McClain"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-09-22 \u2192 2025-09-25",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "JNJ",
+      "company": "Johnson & Johnson Common Stock (JNJ) [ST]",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Lisa McClain",
+        "Pete Sessions",
+        "Scott Scott Franklin"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-06-12 \u2192 2025-06-24",
+      "amount_est": "$31,003 \u2013 $115,000"
+    },
+    {
+      "ticker": "JNJ",
+      "company": "Johnson & Johnson Common Stock",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "John Boozman",
+        "Thomas H. Kean",
+        "Richard Dean Dr McCormick"
+      ],
+      "trade_count": 3,
+      "date_range": "2026-03-19 \u2192 2026-03-26",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "CMCSA",
+      "company": "SP Comcast Corporation - Class A S 08/04/2025 08/05/2025 $1,001 - $15,000",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Gilbert Cisneros",
+        "Julie Johnson",
+        "Scott Scott Franklin"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-08-04 \u2192 2025-08-14",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "SP Alphabet Inc. - Class A Common S (partial) 12/11/2025 01/02/2026 $1,001 - $15,000",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Shelley M Capito",
+        "Thomas H Tuberville",
+        "Dan Newhouse"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-12-11 \u2192 2025-12-17",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "GS",
+      "company": "SP Goldman Sachs Group, Inc. (GS) [ST] S 10/31/2025 11/01/2025 $1,001 - $15,000",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Julie Johnson",
+        "Lisa McClain",
+        "Rafael E Cruz"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-10-31 \u2192 2025-11-13",
+      "amount_est": "$102,003 \u2013 $280,000"
+    },
+    {
+      "ticker": "GS",
+      "company": "Goldman Sachs Group, Inc. (GS) [ST] S (partial) 12/17/2025 12/30/2025 $15,001 -",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Steve Cohen",
+        "Julie Johnson",
+        "Markwayne Mullin"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-12-17 \u2192 2025-12-18",
+      "amount_est": "$31,003 \u2013 $115,000"
+    },
+    {
+      "ticker": "ORCL",
+      "company": "Oracle Corp",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "John Boozman",
+        "Valerie Hoyle",
+        "Thomas H. Kean"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-09-12 \u2192 2025-09-23",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "GOOG",
+      "company": "Alphabet Inc. - Class C Capital Stock (GOOG) [ST]",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "John W. Rose",
+        "Lisa McClain",
+        "Scott Scott Franklin"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-06-03 \u2192 2025-06-16",
+      "amount_est": "$252,003 \u2013 $530,000"
+    },
+    {
+      "ticker": "GOOG",
+      "company": "SP Alphabet Inc. - Class C Capital Stock S 10/30/2025 11/01/2025 $1,001 - $15,000",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Katie Britt",
+        "Lisa McClain",
+        "Julie Johnson"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-10-30 \u2192 2025-11-13",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "CRM",
+      "company": "Salesforce, Inc. Common Stock (CRM) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Jefferson Shreve",
+        "David J. Taylor",
+        "Josh Gottheimer"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-05-08 \u2192 2025-05-22",
+      "amount_est": "$17,003 \u2013 $80,000"
+    },
+    {
+      "ticker": "T",
+      "company": "SP AT&T Inc. (T) [ST] S 06/23/2025 06/23/2025 $1,001 - $15,000",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Julia Letlow",
+        "James French Hill",
+        "James Comer"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-06-23 \u2192 2025-07-03",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "PG",
+      "company": "SP Procter & Gamble Company (PG) [ST] S 07/02/2025 09/11/2025 $1,001 - $15,000",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Valerie Hoyle",
+        "Ritchie John Torres",
+        "Lisa McClain"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-07-02 \u2192 2025-07-11",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "PG",
+      "company": "Procter & Gamble Company (PG) [ST] S 09/10/2025 10/04/2025 $1,001 - $15,000",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Valerie Hoyle",
+        "Katherine M. Clark",
+        "Tim Moore"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-09-10 \u2192 2025-09-23",
+      "amount_est": "$17,003 \u2013 $80,000"
+    },
+    {
+      "ticker": "CMG",
+      "company": "Chipotle Mexican Grill, Inc. Common Stock (CMG) [ST]",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Markwayne Mullin",
+        "Julia Letlow",
+        "Cleo Fields"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-10-30 \u2192 2025-11-03",
+      "amount_est": "$31,003 \u2013 $115,000"
+    },
+    {
+      "ticker": "ABT",
+      "company": "Abbott Laboratories Common Stock S 12/04/2025 01/01/2026 $1,001 - $15,000",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Julia Letlow",
+        "Byron Donalds",
+        "Julie Johnson"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-12-04 \u2192 2025-12-18",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "IBM",
+      "company": "International Business Machines Corporation Common Stock (IBM) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Lloyd Doggett",
+        "Lisa McClain",
+        "Jonathan Jackson"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-06-03 \u2192 2025-06-17",
+      "amount_est": "$17,003 \u2013 $80,000"
+    },
+    {
+      "ticker": "GD",
+      "company": "General Dynamics Corp",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "John Boozman",
+        "Shelley M Capito",
+        "Julie Johnson"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-07-31 \u2192 2025-08-14",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "UNP",
+      "company": "SP Union Pacific Corporation Common S 08/04/2025 08/13/2025 $1,001 - $15,000",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Lisa McClain",
+        "Adam Smith",
+        "Julie Johnson"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-08-04 \u2192 2025-08-14",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Julia Letlow",
+        "John Boozman",
+        "Valerie Hoyle"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-09-17 \u2192 2025-09-23",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon.com, Inc. - Common Stock S 03/09/2026 04/07/2026 $1,001 - $15,000",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Gilbert Cisneros",
+        "Mark Alford",
+        "Jonathan Jackson"
+      ],
+      "trade_count": 3,
+      "date_range": "2026-03-09 \u2192 2026-03-16",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "BRO",
+      "company": "Brown & Brown, Inc. Common Stock (BRO) [ST]",
+      "trade_type": "buy",
+      "trader_count": 3,
+      "traders": [
+        "Lisa McClain",
+        "Byron Donalds",
+        "April McClain Delaney"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-10-24 \u2192 2025-10-30",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "K",
+      "company": "Kellanova",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Gilbert Cisneros",
+        "Shelley M Capito",
+        "Rob Bresnahan"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-12-11 \u2192 2025-12-11",
+      "amount_est": "$3,003 \u2013 $45,000"
+    },
+    {
+      "ticker": "TMUS",
+      "company": "SP T-Mobile US, Inc. (TMUS) [ST] S 10/30/2025 11/01/2025 $1,001 - $15,000",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Markwayne Mullin",
+        "Lisa McClain",
+        "Jonathan Jackson"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-10-30 \u2192 2025-11-11",
+      "amount_est": "$52,003 \u2013 $130,000"
+    },
+    {
+      "ticker": "IBM",
+      "company": "JT International Business Machines S (partial) 08/12/2025 09/04/2025 $1,001 - $15,000",
+      "trade_type": "sell",
+      "trader_count": 3,
+      "traders": [
+        "Josh Gottheimer",
+        "Julie Johnson",
+        "Jonathan Jackson"
+      ],
+      "trade_count": 3,
+      "date_range": "2025-08-12 \u2192 2025-08-14",
+      "amount_est": "$3,003 \u2013 $45,000"
+    }
+  ],
+  "insights": [
+    {
+      "text": "1153 trades (22%) were filed after the 45-day legal deadline",
+      "type": "negative"
+    },
+    {
+      "text": "Top performer: John Fetterman with avg +17.9% return over 30 days (6 scored trades)",
+      "type": "positive"
+    },
+    {
+      "text": "Biggest cluster: 4 politicians all buy MSFT within 2 weeks (2025-05-08 \u2192 2025-05-21)",
+      "type": "highlight"
+    },
+    {
+      "text": "Most traded: MSFT (Microsoft Corporation - Common) \u2014 83 trades by 29 politicians",
+      "type": "info"
+    },
+    {
+      "text": "Congress is net BUYING \u2014 51% buy ratio across 5204 trades",
+      "type": "highlight"
+    }
+  ]
+}

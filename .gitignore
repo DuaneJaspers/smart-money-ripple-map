@@ -1,0 +1,33 @@
+# ══ SECRETS — NEVER COMMIT ══
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# ══ DATABASE ══
+data.db
+data.db-journal
+data.db-wal
+data.db-shm
+data/
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# ══ PYTHON ══
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ══ OS ══
+.DS_Store
+Thumbs.db
+
+# ══ EDITOR ══
+.vscode/
+.idea/
+*.swp
